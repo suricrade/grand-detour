@@ -19,6 +19,11 @@
   };
 
   const $ = (sel, el) => (el || document).querySelector(sel);
+  // Espaces fines insécables avant ! ? ; : et dans les guillemets (pas d'orphelins en fin de ligne)
+  const typo = (html) => html
+    .replace(/ ([!?;»])/g, '\u202f$1')
+    .replace(/« /g, '«\u202f')
+    .replace(/([^\s"=]) : /g, '$1\u202f: ');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   // ---------- Stockage ----------
@@ -108,7 +113,7 @@
   }
   function ouvrirOverlay(html, classe) {
     overlay.className = 'overlay ouvert ' + (classe || '');
-    overlay.innerHTML = '<div class="overlay-contenu">' + html + '</div>';
+    overlay.innerHTML = '<div class="overlay-contenu">' + typo(html) + '</div>';
     overlay.scrollTop = 0;
     const c = overlay.firstElementChild; if (c) c.scrollTop = 0;
   }
@@ -148,13 +153,15 @@
       return `<p class="alerte">⛽ ${MODES[t].court} : plus que ${c.reste} question${c.reste > 1 ? 's' : ''}. Bientôt à court : demande de nouvelles questions à Claude.</p>`;
     }).join('');
 
-    ecrans.accueil.innerHTML = `
+    ecrans.accueil.innerHTML = typo(`
       <div class="accueil-inner">
         <header class="logo">
           ${logoSVG()}
-          <h1>Le Grand<br>Détour</h1>
+          <h1>Le Grand Détour</h1>
           <p class="sous-titre">Le jeu de culture G de la banquette arrière</p>
         </header>
+
+        ${enCours ? `<button class="btn btn-principal btn-reprendre" id="btn-reprendre" type="button">▶ Reprendre la partie<small>${esc(enCours.joueurs[0].nom)} case ${enCours.joueurs[0].pos} · ${esc(enCours.joueurs[1].nom)} case ${enCours.joueurs[1].pos}</small></button>` : ''}
 
         <section class="bloc">
           <h2>Les joueurs</h2>
@@ -170,16 +177,14 @@
 
         <section class="bloc">
           <h2>Le mode</h2>
-          <div class="modes">${['estimation', 'lien', 'melange'].map(carteMode).join('')}</div>
           ${alertes}
+          <div class="modes">${['estimation', 'lien', 'melange'].map(carteMode).join('')}</div>
         </section>
-
-        <div class="actions-accueil">
-          ${enCours ? `<button class="btn btn-principal" id="btn-reprendre" type="button">Reprendre la partie<small>${esc(enCours.joueurs[0].nom)} (case ${enCours.joueurs[0].pos}) · ${esc(enCours.joueurs[1].nom)} (case ${enCours.joueurs[1].pos})</small></button>` : ''}
-          <button class="btn ${enCours ? 'btn-secondaire' : 'btn-principal'}" id="btn-jouer" type="button">${enCours ? 'Nouvelle partie' : 'C\u2019est parti !'}</button>
-          <button class="btn-lien" id="btn-regles" type="button">Comment jouer ?</button>
-        </div>
-      </div>`;
+        <button class="btn-lien" id="btn-regles" type="button">Comment jouer ?</button>
+      </div>
+      <div class="actions-accueil">
+        <button class="btn ${enCours ? 'btn-secondaire' : 'btn-principal'}" id="btn-jouer" type="button">${enCours ? 'Nouvelle partie' : 'C\u2019est parti !'}</button>
+      </div>`);
 
     ecrans.accueil.querySelectorAll('.carte-mode').forEach((b) => b.addEventListener('click', () => {
       store.ecrire(CLE_MODE, b.dataset.mode);
@@ -233,7 +238,7 @@
       <h3>L\u2019Estimation</h3>
       <p>Le plus proche du bon chiffre gagne. Pile ou à moins de 2 % (± 2 ans pour une date) : <strong>+3 cases bonus</strong>. Égalité : les deux avancent.</p>
       <h3>Le Lien caché</h3>
-      <p>Trouve ce qui relie les 4 éléments. Ceux qui trouvent avancent. Le verdict automatique se trompe ? Appuie sur <strong>« Je conteste »</strong>.</p>
+      <p>Trouve ce qui relie les 4 éléments. Ceux qui trouvent avancent. Le verdict automatique se trompe ? Corrigez-le ensemble avec <strong>« Je valide »</strong> ou <strong>« Je conteste »</strong>.</p>
       <h3>Les cases spéciales</h3>
       <ul class="legende">${['pont', 'puits', 'pari', 'vol', 'retour'].map(ligne).join('')}</ul>
       <p class="petit">Une case atteinte grâce à un pont, un retour ou un échange ne déclenche pas d\u2019autre effet.</p>
@@ -246,6 +251,10 @@
   function demarrerJeu() {
     montrer('jeu');
     Plateau.dessiner(svg, COULEURS);
+    svg.querySelectorAll('.case.speciale').forEach((c) => c.addEventListener('click', () => {
+      if (document.querySelector('.banniere') || S.phase === 'roule') return;
+      banniere(c.dataset.type, null);
+    }));
     Plateau.placerTous(svg, [J(0).pos, J(1).pos]);
     // Une animation interrompue (fermeture de l'appli) reprend proprement
     if (S.phase === 'roule') S.phase = 'des';
@@ -255,9 +264,9 @@
   function rendreEntete() {
     const statut = (j) => {
       const s = [];
-      if (j.bloque) s.push('<span class="statut" title="Dans le puits">🕳️ puits</span>');
-      if (j.vol) s.push('<span class="statut" title="Vol prêt">🎭 vol</span>');
-      if (j.pari) s.push('<span class="statut" title="Pari à faire">❓ pari</span>');
+      if (j.bloque) s.push(`<span class="statut" style="background:${INFOS.puits.couleur}">PUITS</span>`);
+      if (j.vol) s.push(`<span class="statut" style="background:${INFOS.vol.couleur}">VOL</span>`);
+      if (j.pari) s.push(`<span class="statut" style="background:${INFOS.pari.couleur}">PARI</span>`);
       return s.join('');
     };
     const ce = compteur('estimation'), cl = compteur('lien');
@@ -265,13 +274,13 @@
       <div class="joueurs">
         ${[0, 1].map((i) => `<div class="chip-joueur" style="--c:${COULEURS[i]}">
           <span class="pastille">${voitureMini(COULEURS[i])}</span>
-          <span class="chip-txt"><strong>${nomJ(i)}</strong><small>case ${J(i).pos}${statut(J(i))}</small></span>
+          <span class="chip-txt"><strong>${nomJ(i)}</strong><small>case ${J(i).pos} ${statut(J(i))}</small></span>
         </div>`).join('')}
         <button class="btn-menu" id="btn-menu" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
       <div class="compteurs ${ce.reste <= SEUIL_ALERTE || cl.reste <= SEUIL_ALERTE ? 'bas' : ''}">
-        <span>Estimation : <b>${ce.faites} / ${ce.total}</b> jouées</span>
-        <span>Lien caché : <b>${cl.faites} / ${cl.total}</b> jouées</span>
+        <span>Estimation : <b>${ce.faites} / ${ce.total}</b><i> jouées</i></span>
+        <span>Lien caché : <b>${cl.faites} / ${cl.total}</b><i> jouées</i></span>
       </div>`;
     $('#btn-menu').addEventListener('click', ouvrirMenu);
   }
@@ -282,7 +291,7 @@
       <p>Manche ${S.manche} · ${MODES[S.mode].nom}</p>
       <button class="btn btn-principal" id="m-reprendre" type="button">Continuer la partie</button>
       <button class="btn btn-secondaire" id="m-regles" type="button">Règles et cases spéciales</button>
-      <button class="btn btn-secondaire" id="m-accueil" type="button">Accueil (partie sauvegardée)</button>
+      <button class="btn btn-secondaire" id="m-accueil" type="button">Retour à l\u2019accueil<small>la partie est sauvegardée</small></button>
       <button class="btn-lien danger" id="m-abandon" type="button">Abandonner la partie</button>
     </div>`, 'dialogue');
     $('#m-reprendre').addEventListener('click', () => { fermerOverlay(); rendrePhase(); });
@@ -294,7 +303,7 @@
   }
 
   function panneau(html) {
-    $('#panneau').innerHTML = html;
+    $('#panneau').innerHTML = typo(html);
   }
 
   function rendrePhase() {
@@ -323,7 +332,7 @@
       <div class="msg">${m.titre ? `<strong>${m.titre}</strong>` : ''}${m.texte ? `<span>${m.texte}</span>` : ''}</div>
       <button class="btn btn-principal" id="btn-suivante" type="button">
         ${S.manche === 1 ? 'Première question' : 'Question suivante'}
-        <small>Manche ${S.manche} · ${MODES[t].nom}</small>
+        <small>Manche ${S.manche} · ${MODES[t].nom} · ${nomJ(S.premier)} répond en 1er</small>
       </button>`);
     $('#btn-suivante').addEventListener('click', debutManche);
   }
@@ -340,9 +349,9 @@
       <div class="bandeau-joueur">${voitureMini(COULEURS[i])}<span>${nomJ(i)}</span></div>
       <div class="mini-case grande" style="background:${INFOS.pari.couleur}"><svg viewBox="-14 -14 28 28">${ICONES.pari}</svg></div>
       <h2>Case Pari !</h2>
-      <p>Combien de cases mises-tu sur la prochaine question ?</p>
+      <p>Tu es case ${J(i).pos}. Combien de cases mises-tu sur la prochaine question ?</p>
       <div class="choix-mise">${[1, 2, 3].map((n) => `<button class="btn-mise" data-n="${n}" type="button">${n}</button>`).join('')}</div>
-      <p class="petit">Gagné : tu avances d\u2019autant en plus du dé.<br>Perdu : tu recules d\u2019autant.</p>
+      <p class="regle-pari"><b>Gagné</b> : tu avances d\u2019autant en plus du dé.<br><b>Perdu</b> : tu recules d\u2019autant.</p>
     </div>`, 'plein');
     overlay.querySelectorAll('.btn-mise').forEach((b) => b.addEventListener('click', () => {
       J(i).mise = +b.dataset.n;
@@ -370,33 +379,30 @@
     if (!qi) { S.phase = 'plateau'; return rendrePhase(); }
     const i = ordre()[S.etape];
     const entete = `<div class="bandeau-joueur" style="--c:${COULEURS[i]}">${voitureMini(COULEURS[i])}<span>À toi, ${nomJ(i)}</span></div>
-      <p class="type-q">${iconeMode(S.q.type)} ${MODES[S.q.type].nom} · ${S.etape === 0 ? '1re' : '2e'} réponse${J(i).mise ? ` · <b>pari : ${J(i).mise} case${J(i).mise > 1 ? 's' : ''}</b>` : ''}</p>`;
+      <p class="type-q">${iconeMode(S.q.type)} ${MODES[S.q.type].nom} · ${compteur(S.q.type).faites}/${compteur(S.q.type).total} · ${S.etape === 0 ? '1re' : '2e'} réponse${J(i).mise ? ` · <b>pari : ${J(i).mise} case${J(i).mise > 1 ? 's' : ''}</b>` : ''}</p>`;
 
     if (S.q.type === 'estimation') {
       const annee = qi.unite === 'année';
       ouvrirOverlay(`<div class="ecran-question" style="--c:${COULEURS[i]}">
         ${entete}
         <h2 class="question">${esc(qi.question)}</h2>
-        <div class="saisie-nombre">
-          <input id="rep" type="text" inputmode="decimal" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="${annee ? 'ex. 1850' : '?'}" enterkeyhint="done" aria-label="Ta réponse">
-          <span class="unite">${annee ? '' : esc(qi.unite)}</span>
+        <p class="unite-label">Ta réponse ${annee ? '(une année)' : 'en <b>' + esc(qi.unite) + '</b>'}</p>
+        <div class="ligne-saisie">
+          <div class="saisie-nombre">
+            <input id="rep" type="text" inputmode="decimal" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="${annee ? 'Année' : '?'}" enterkeyhint="done" aria-label="Ta réponse">
+          </div>
+          <button class="btn btn-principal btn-ok" id="btn-valider" type="button" disabled>OK</button>
         </div>
-        <div class="aide-saisie">
-          <span id="apercu" class="apercu">${annee ? 'Une année' : '&nbsp;'}</span>
-          ${annee ? '' : '<button type="button" class="btn-zeros" id="btn-000">+ 000</button>'}
-        </div>
-        <button class="btn btn-principal" id="btn-valider" type="button" disabled>Valider</button>
+        <p id="apercu" class="apercu">&nbsp;</p>
       </div>`, 'plein');
       const inp = $('#rep'), ok = $('#btn-valider'), ap = $('#apercu');
       const maj = () => {
         const n = V.lireNombre(inp.value);
         ok.disabled = !isFinite(n);
-        ap.textContent = isFinite(n) ? (annee ? 'Année ' + Math.round(n) : '= ' + V.formater(n) + ' ' + qi.unite) : (inp.value ? 'Nombre non reconnu' : (annee ? 'Une année' : '\u00a0'));
+        ap.textContent = isFinite(n) ? (annee ? 'Année ' + Math.round(n) : '= ' + V.formater(n) + ' ' + qi.unite) : (inp.value ? 'Nombre non reconnu' : '\u00a0');
         ap.classList.toggle('erreur', !!inp.value && !isFinite(n));
       };
       inp.addEventListener('input', maj);
-      const z = $('#btn-000');
-      if (z) z.addEventListener('click', () => { inp.value = (inp.value || '1') + '000'; maj(); inp.focus(); });
       inp.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !ok.disabled) valider(); });
       const valider = () => {
         const n = V.lireNombre(inp.value);
@@ -405,22 +411,40 @@
         enregistrerReponse(i, n);
       };
       ok.addEventListener('click', valider);
+      garderVisible(inp);
       setTimeout(() => inp.focus(), 250);
     } else {
       ouvrirOverlay(`<div class="ecran-question" style="--c:${COULEURS[i]}">
         ${entete}
         <h2 class="question petite">Qu\u2019est-ce qui relie ces 4 éléments ?</h2>
         <div class="tuiles">${qi.elements.map((e) => `<div class="tuile"><span>${esc(e)}</span></div>`).join('')}</div>
-        <input id="rep" class="saisie-texte" type="text" autocomplete="off" autocapitalize="off" placeholder="Le lien, c\u2019est…" enterkeyhint="done" maxlength="60" aria-label="Ta réponse">
-        <button class="btn btn-principal" id="btn-valider" type="button" disabled>Valider</button>
-        <button class="btn-lien" id="btn-seche" type="button">Je sèche, je passe</button>
+        <div class="ligne-saisie">
+          <input id="rep" class="saisie-texte" type="text" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" placeholder="Le lien, c\u2019est…" enterkeyhint="done" maxlength="60" aria-label="Ta réponse">
+          <button class="btn btn-principal btn-ok" id="btn-valider" type="button" disabled>OK</button>
+        </div>
+        <button class="btn-lien" id="btn-seche" type="button">Aucune idée</button>
       </div>`, 'plein');
       const inp = $('#rep'), ok = $('#btn-valider');
       inp.addEventListener('input', () => { ok.disabled = !inp.value.trim(); });
       inp.addEventListener('keydown', (e) => { if (e.key === 'Enter' && inp.value.trim()) { inp.blur(); enregistrerReponse(i, inp.value.trim()); } });
       ok.addEventListener('click', () => { inp.blur(); enregistrerReponse(i, inp.value.trim()); });
       $('#btn-seche').addEventListener('click', () => enregistrerReponse(i, ''));
+      garderVisible(inp);
     }
+  }
+
+  // Quand le clavier iOS s'ouvre, garde la ligne de saisie (et son bouton OK) visible
+  function garderVisible(inp) {
+    const ligne = inp.closest('.ligne-saisie') || inp;
+    const recentrer = () => setTimeout(() => {
+      if (document.activeElement !== inp) return;
+      const vv = window.visualViewport;
+      const r = ligne.getBoundingClientRect();
+      const bas = vv ? vv.height + vv.offsetTop : window.innerHeight;
+      if (r.bottom > bas - 8 || r.top < 0) ligne.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }, 320);
+    inp.addEventListener('focus', recentrer);
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', recentrer);
   }
 
   function enregistrerReponse(i, valeur) {
@@ -489,7 +513,7 @@
     const maxE = Math.max(Math.abs(ec[0]), Math.abs(ec[1])) || 1;
     const posBarre = (e) => 50 + (e / maxE) * 42;
     const cartes = [0, 1].map((k) => {
-      const e = V.ecart(S.reponses[k], r, qi.unite);
+      const e = V.ecart(S.reponses[k], r, qi.unite, qi.unite === 'année' ? '' : qi.unite);
       const gagne = gagnants.includes(k);
       return `<div class="carte-rep ${gagne ? 'gagne' : ''}" style="--c:${COULEURS[k]}">
         <div class="carte-nom">${voitureMini(COULEURS[k])}<strong>${nomJ(k)}</strong>${gagne ? '<span class="badge">🏆</span>' : ''}</div>
@@ -504,13 +528,13 @@
       <div class="barre-ecart" aria-hidden="true">
         <div class="barre-fond"></div>
         <div class="barre-cible"></div>
-        ${[0, 1].map((k) => `<div class="barre-point" style="left:${posBarre(ec[k])}%;--c:${COULEURS[k]};--d:${k * 120}ms"><span>${esc(J(k).nom.slice(0, 1).toUpperCase())}</span></div>`).join('')}
+        ${[0, 1].map((k) => `<div class="barre-point" style="left:${posBarre(ec[k])}%;--d:${k * 120}ms">${voitureMini(COULEURS[k])}</div>`).join('')}
         <div class="barre-legende"><span>trop bas</span><span>trop haut</span></div>
       </div>
       <div class="cartes-rep">${cartes}</div>
       <p class="verdict">${texteGagnants(gagnants, 'estimation')}</p>
       <div class="explication">${esc(qi.explication)}${qi.source ? ` <a href="${esc(qi.source)}" target="_blank" rel="noopener">Source</a>` : ''}</div>
-      <button class="btn btn-principal" id="btn-continuer" type="button">${gagnants.length ? 'Au dé !' : 'Continuer'}</button>
+      <div class="barre-collante"><button class="btn btn-principal" id="btn-continuer" type="button">${gagnants.length ? 'Au dé !' : 'Continuer'}</button></div>
     </div>`, 'plein revel');
     if (anime) compterJusqua($('#compteur-rep'), r, aff);
     $('#btn-continuer').addEventListener('click', () => resoudreManche(gagnants, bonus));
@@ -534,22 +558,28 @@
       const cartes = [0, 1].map((k) => {
         const rep = S.reponses[k];
         const ok = S.verdicts[k];
-        const conteste = S.verdicts[k] !== S.auto[k];
+        const corrige = S.verdicts[k] !== S.auto[k];
+        let bouton = '';
+        if (rep) {
+          if (corrige) bouton = `<button class="btn-conteste" data-k="${k}" type="button">↩ Annuler</button>`;
+          else if (ok) bouton = `<button class="btn-conteste" data-k="${k}" type="button">✗ Je conteste</button>`;
+          else bouton = `<button class="btn-conteste" data-k="${k}" type="button">✓ Je valide</button>`;
+        }
         return `<div class="carte-rep ${ok ? 'gagne' : 'rate'}" style="--c:${COULEURS[k]}">
           <div class="carte-nom">${voitureMini(COULEURS[k])}<strong>${nomJ(k)}</strong></div>
-          <div class="carte-texte">${rep ? '« ' + esc(rep) + ' »' : '<i>a séché</i>'}</div>
-          <div class="carte-verdict">${ok ? '✓ Trouvé' : '✗ Raté'}${conteste ? ' <small>(corrigé à la main)</small>' : ''}</div>
-          <button class="btn-conteste" data-k="${k}" type="button">${conteste ? 'Annuler' : 'Je conteste'}</button>
+          <div class="carte-texte">${rep ? '« ' + esc(rep) + ' »' : '<i>aucune idée</i>'}</div>
+          <div class="carte-verdict">${ok ? '✓ Trouvé' : '✗ Raté'}${corrige ? ' <small>corrigé à la main</small>' : ''}</div>
+          ${bouton}
         </div>`;
       }).join('');
       ouvrirOverlay(`<div class="ecran-revel ${anime ? 'anime' : ''}">
-        <div class="tuiles mini">${qi.elements.map((e) => `<div class="tuile"><span>${esc(e)}</span></div>`).join('')}</div>
         <div class="bonne-rep lien"><small>Le lien</small><span>${esc(qi.lien)}</span></div>
-        <div class="explication">${esc(qi.explication)}</div>
         <div class="cartes-rep">${cartes}</div>
-        <p class="aide-conteste">Le verdict automatique se trompe ? Appuie sur « Je conteste ».</p>
+        <p class="aide-conteste">Le verdict automatique se trompe ? Décidez-en ensemble : « Je valide » ou « Je conteste ».</p>
         <p class="verdict">${texteGagnants(g, 'lien')}</p>
-        <button class="btn btn-principal" id="btn-continuer" type="button">${g.length ? 'Au dé !' : 'Continuer'}</button>
+        <div class="explication">${esc(qi.explication)}</div>
+        <div class="tuiles mini">${qi.elements.map((e) => `<div class="tuile"><span>${esc(e)}</span></div>`).join('')}</div>
+        <div class="barre-collante"><button class="btn btn-principal" id="btn-continuer" type="button">${g.length ? 'Au dé !' : 'Continuer'}</button></div>
       </div>`, 'plein revel');
       anime = false;
       overlay.querySelectorAll('.btn-conteste').forEach((b) => b.addEventListener('click', () => {
@@ -615,7 +645,7 @@
       panneau(`<div class="msg" style="--c:${COULEURS[k]}"><strong>Pari perdu pour ${nomJ(k)}</strong><span>Recule de ${item.n} case${item.n > 1 ? 's' : ''}.</span></div>
         <button class="btn btn-principal" id="btn-recul" type="button">OK, je recule</button>`);
       $('#btn-recul').addEventListener('click', async () => {
-        $('#btn-recul').disabled = true;
+        desactiverPanneau();
         S.phase = 'roule'; sauver();
         const dest = Math.max(0, J(k).pos - item.n);
         await bouger(k, dest, 'pas');
@@ -627,13 +657,13 @@
     const autre = 1 - k;
     const details = [];
     if (item.sortie) details.push('🎉 Sorti du puits !');
-    if (item.bonus) details.push('🎯 +3 bonus');
-    if (item.mise) details.push(`❓ +${item.mise} pari`);
+    if (item.bonus) details.push('🎯 +3 dans le mille');
+    if (item.mise) details.push(`+${item.mise} grâce au pari`);
     const peutVoler = item.vol && J(autre).pos !== J(k).pos;
     panneau(`<div class="msg" style="--c:${COULEURS[k]}"><strong>${nomJ(k)}, lance le dé !</strong>${details.length ? `<span>${details.join(' · ')}</span>` : ''}</div>
-      <div class="actions-de">
-        <button class="btn btn-principal" id="btn-de" type="button">🎲 Lancer le dé</button>
-        ${peutVoler ? `<button class="btn btn-vol" id="btn-vol" type="button">🎭 Voler la place de ${nomJ(autre)} <small>(case ${J(autre).pos}, au lieu du dé)</small></button>` : ''}
+      <div class="actions-de ${peutVoler ? 'deux' : ''}">
+        <button class="btn btn-principal" id="btn-de" type="button">🎲 Lancer le dé${item.bonus + item.mise ? `<small>+${item.bonus + item.mise} en plus</small>` : ''}</button>
+        ${peutVoler ? `<button class="btn btn-vol" id="btn-vol" type="button">🎭 Prendre la case ${J(autre).pos}<small>de ${nomJ(autre)}, sans dé ni bonus</small></button>` : ''}
       </div>`);
     $('#btn-de').addEventListener('click', async () => {
       desactiverPanneau();
@@ -667,14 +697,21 @@
     });
   }
 
-  function desactiverPanneau() { $('#panneau').querySelectorAll('button').forEach((b) => { b.disabled = true; }); }
+  function desactiverPanneau() {
+    const z = $('#panneau .actions-de') || $('#panneau .btn');
+    if (z) z.style.visibility = 'hidden';
+    $('#panneau').querySelectorAll('button').forEach((b) => { b.disabled = true; });
+  }
 
   function montrerTotal(n, item, total) {
     const extra = [];
     if (item.bonus) extra.push('3 bonus');
     if (item.mise) extra.push(item.mise + ' pari');
     const m = $('#panneau .msg');
-    if (m) m.innerHTML = `<strong>🎲 ${n}${extra.length ? ' + ' + extra.join(' + ') : ''} = ${total} case${total > 1 ? 's' : ''}</strong>`;
+    const dest = Math.min(ARRIVEE, J(item.j).pos + total);
+    if (m) m.innerHTML = extra.length
+      ? `<strong>🎲 ${n} + ${extra.join(' + ')} = ${total} cases</strong><span>direction case ${dest}</span>`
+      : `<strong>🎲 ${n} → case ${dest}</strong>`;
   }
 
   async function bouger(k, dest, style) {
@@ -707,7 +744,7 @@
       el.className = 'banniere';
       el.style.setProperty('--b', INFOS[type].couleur);
       el.innerHTML = `<div class="mini-case grande" style="background:${INFOS[type].couleur}"><svg viewBox="-14 -14 28 28">${ICONES[type]}</svg></div>
-        <strong>${INFOS[type].nom} !</strong><span>${INFOS[type].regle}</span><button class="btn btn-blanc" type="button">OK</button>`;
+        <strong>${INFOS[type].nom} !</strong><span>${INFOS[type].regle}</span><button class="btn btn-principal" type="button">OK</button>`;
       $('#zone-plateau').appendChild(el);
       const fin = () => { el.remove(); ok(); };
       el.querySelector('button').addEventListener('click', fin);
@@ -766,13 +803,13 @@
   function phaseVictoire() {
     const k = S.vainqueur;
     store.effacer(CLE_PARTIE);
-    const confettis = Array.from({ length: 36 }, (_, i) => `<i style="--x:${(i * 37) % 100}%;--r:${(i * 53) % 360}deg;--d:${(i % 12) * 0.12}s;--c:${['#FF6B4A', '#3D8BFF', '#FFC93C', '#2E9E5B', '#8B5CF6'][i % 5]}"></i>`).join('');
+    const confettis = Array.from({ length: 20 }, (_, i) => `<i style="--x:${(i * 37) % 100}%;--r:${(i * 53) % 360}deg;--d:${(i % 12) * 0.12}s;--c:${['#FF6B4A', '#3D8BFF', '#FFC93C', '#2E9E5B', '#8B5CF6'][i % 5]}"></i>`).join('');
     ouvrirOverlay(`<div class="ecran-victoire" style="--c:${COULEURS[k]}">
       <div class="confettis">${confettis}</div>
       <div class="soleil-victoire">${voitureMini(COULEURS[k])}</div>
       <p>🏖️ Premier à la plage !</p>
       <h2>${nomJ(k)}<br>gagne !</h2>
-      <p class="petit">En ${S.manche} manche${S.manche > 1 ? 's' : ''}. ${nomJ(1 - k)} s\u2019est arrêté case ${J(1 - k).pos}.</p>
+      <p class="petit">En ${S.manche} manche${S.manche > 1 ? 's' : ''}. ${nomJ(1 - k)} finit case ${J(1 - k).pos}.</p>
       <button class="btn btn-blanc" id="btn-revanche" type="button">La revanche !</button>
       <button class="btn-lien clair" id="btn-accueil" type="button">Retour à l\u2019accueil</button>
     </div>`, 'plein victoire');
@@ -793,7 +830,7 @@
       <h2>⛽ Plus d\u2019essence !</h2>
       <p>Toutes les questions « ${MODES[t].nom} » ont été jouées.</p>
       <p><strong>Demande de nouvelles questions à Claude</strong> : elles s\u2019ajouteront sans perdre ta progression.</p>
-      ${resteAutre ? `<button class="btn btn-principal" id="e-autre" type="button">Continuer en ${MODES[autre].nom}<small>${resteAutre} questions restantes</small></button>` : ''}
+      ${resteAutre ? `<button class="btn btn-principal" id="e-autre" type="button">Passer ${autre === 'lien' ? 'au Lien caché' : 'à l\u2019Estimation'}<small>${resteAutre} questions restantes</small></button>` : ''}
       <button class="btn btn-secondaire" id="e-reset" type="button">Rejouer les anciennes questions</button>
       <button class="btn-lien" id="e-accueil" type="button">Accueil</button>
     </div>`, 'dialogue');
@@ -838,14 +875,6 @@
     }
     rendreAccueil();
   }
-
-  // Empêche le zoom par double-tap sur iOS
-  let dernierTap = 0;
-  document.addEventListener('touchend', (e) => {
-    const t = Date.now();
-    if (t - dernierTap < 300 && !e.target.closest('input')) e.preventDefault();
-    dernierTap = t;
-  }, { passive: false });
 
   window.addEventListener('pagehide', sauver);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sauver(); });

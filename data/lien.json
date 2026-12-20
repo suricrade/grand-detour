@@ -75,7 +75,10 @@
       "partie du corps",
       "parties du corps",
       "membre cache",
-      "corps dans le mot"
+      "corps dans le mot",
+      "corps",
+      "anatomie",
+      "membre"
     ],
     "explication": "DOS-sier, PIED-estal, BRAS-serie et MAIN-ate (un oiseau qui imite la voix humaine) !",
     "theme": "Langue",
@@ -228,7 +231,7 @@
       "bagnoles",
       "modeles de voiture"
     ],
-    "explication": "Ford Mustang, Fiat Panda, Volkswagen Coccinelle et Citroën Picasso. Celle-là, elle est pour la route !",
+    "explication": "Ford Mustang, Fiat Panda, Volkswagen Coccinelle et Citroën Xsara Picasso. Celle-là, elle est pour la route !",
     "theme": "Objets",
     "difficulte": "moyen"
   },
@@ -815,7 +818,11 @@
       "par erreur",
       "serendipite",
       "sans faire expres",
-      "accidentellement"
+      "accidentellement",
+      "accidentel",
+      "accidentelle",
+      "fortuit",
+      "decouverte accidentelle"
     ],
     "explication": "Une colle ratée, une moisissure oubliée, une barre chocolatée qui fond près d'un radar… et un écran qui s'illumine tout seul dans le labo de Röntgen en 1895.",
     "theme": "Inventions",
@@ -838,9 +845,13 @@
       "pas capitale",
       "fausses capitales",
       "pas de capitale",
-      "pas les capitales"
+      "pas les capitales",
+      "plus grande ville",
+      "plus grandes villes",
+      "capitale economique",
+      "capitales economiques"
     ],
-    "explication": "Les vraies capitales : Canberra, Washington, Berne et Rabat. Et la Suisse n'a même pas de capitale officielle : Berne est la « ville fédérale » !",
+    "explication": "Les capitales : Canberra, Washington, Rabat… et Berne, que la Suisse appelle officiellement « ville fédérale » plutôt que capitale !",
     "theme": "Géographie",
     "difficulte": "moyen"
   },

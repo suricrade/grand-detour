@@ -59,7 +59,7 @@
     "reponse": 68,
     "unite": "ans",
     "explication": "L'Américain Charles Osborne a eu le hoquet de 1922 à 1990. Il s'est arrêté tout seul, un an avant sa mort.",
-    "source": "https://en.wikipedia.org/wiki/Charles_Osborne_(hiccups)",
+    "source": "https://en.wikipedia.org/wiki/Charles_Osborne_(farmer)",
     "theme": "Corps humain"
   },
   {
@@ -68,7 +68,7 @@
     "reponse": 3,
     "unite": "mm",
     "explication": "Environ 3 mm, la taille d'un grain de riz. Il se trouve dans l'oreille et transmet les sons.",
-    "source": "https://fr.wikipedia.org/wiki/Étrier_(anatomie)",
+    "source": "https://fr.wikipedia.org/wiki/Étrier_(os)",
     "theme": "Corps humain"
   },
   {
@@ -95,7 +95,7 @@
     "reponse": 1306,
     "unite": "pattes",
     "explication": "1 306 pattes ! Eumillipes persephone est le premier « mille-pattes » qui en a vraiment plus de mille.",
-    "source": "https://en.wikipedia.org/wiki/Eumillipes_persephone",
+    "source": "https://en.wikipedia.org/wiki/Eumillipes",
     "theme": "Animaux"
   },
   {
@@ -131,7 +131,7 @@
     "reponse": 22,
     "unite": "mois",
     "explication": "Environ 22 mois, record chez les mammifères ! Le petit pèse autour de 100 kg à la naissance.",
-    "source": "https://fr.wikipedia.org/wiki/Éléphant_d'Afrique",
+    "source": "https://fr.wikipedia.org/wiki/Éléphant",
     "theme": "Animaux"
   },
   {
@@ -145,7 +145,7 @@
   },
   {
     "id": "E017",
-    "question": "Quelle vitesse a atteint un faucon pèlerin en piqué, lors du record homologué par le Guinness ?",
+    "question": "Quelle vitesse record a-t-on mesurée sur un faucon pèlerin en piqué, lors d'une expérience en 1999 ?",
     "reponse": 389,
     "unite": "km/h",
     "explication": "389 km/h, mesurés en 1999 sur un faucon dressé lâché depuis un avion. L'animal le plus rapide du monde !",
@@ -176,7 +176,7 @@
     "reponse": 30000,
     "unite": "°C",
     "explication": "Environ 30 000 °C : cinq fois plus chaud que la surface du Soleil !",
-    "source": "https://fr.wikipedia.org/wiki/Éclair_(météorologie)",
+    "source": "https://fr.wikipedia.org/wiki/Tonnerre",
     "theme": "Nature"
   },
   {
@@ -203,7 +203,7 @@
     "reponse": 89.2,
     "unite": "°C sous zéro",
     "explication": "−89,2 °C, le 21 juillet 1983, à la station russe Vostok, en Antarctique. Des satellites ont repéré près de −98 °C dans des creux de neige, mais sans thermomètre officiel.",
-    "source": "https://fr.wikipedia.org/wiki/Station_Vostok",
+    "source": "https://fr.wikipedia.org/wiki/Base_antarctique_Vostok",
     "theme": "Nature"
   },
   {
@@ -311,7 +311,7 @@
     "reponse": 123,
     "unite": "jours",
     "explication": "384 400 km ÷ 130 km/h ≈ 2 957 h ≈ 123 jours. Prévoir beaucoup de pauses pipi.",
-    "source": "https://fr.wikipedia.org/wiki/Distance_de_la_Terre_à_la_Lune",
+    "source": "https://fr.wikipedia.org/wiki/Orbite_de_la_Lune",
     "theme": "Espace"
   },
   {
@@ -401,7 +401,7 @@
     "reponse": 187888,
     "unite": "lacs",
     "explication": "187 888 ! On la surnomme « le pays des mille lacs »… c'est très modeste.",
-    "source": "https://fr.wikipedia.org/wiki/Liste_des_lacs_de_Finlande",
+    "source": "https://fr.wikipedia.org/wiki/Lacs_de_Finlande",
     "theme": "Géographie"
   },
   {
@@ -428,7 +428,7 @@
     "reponse": 38,
     "unite": "minutes",
     "explication": "Environ 38 minutes (45 selon certains récits) ! Zanzibar a capitulé juste après le bombardement du palais du sultan.",
-    "source": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarienne",
+    "source": "https://fr.wikipedia.org/wiki/Bombardement_de_Zanzibar",
     "theme": "Histoire"
   },
   {
@@ -437,7 +437,7 @@
     "reponse": 50,
     "unite": "année",
     "explication": "Vers l'an 50 ! Héron d'Alexandrie l'a décrit : la pièce tombait sur un plateau qui ouvrait une valve.",
-    "source": "https://fr.wikipedia.org/wiki/Distributeur_automatique",
+    "source": "https://fr.wikipedia.org/wiki/Distribution_automatique",
     "theme": "Histoire"
   },
   {
@@ -518,7 +518,7 @@
     "reponse": 1843,
     "unite": "année",
     "explication": "En 1843, par l'Écossais Alexander Bain : plus de 30 ans AVANT le téléphone (1876) !",
-    "source": "https://fr.wikipedia.org/wiki/Télécopie",
+    "source": "https://fr.wikipedia.org/wiki/Télécopieur",
     "theme": "Inventions"
   },
   {
@@ -554,7 +554,7 @@
     "reponse": 1860,
     "unite": "année",
     "explication": "En 1860, par le Français Scott de Martinville : on y entend « Au clair de la lune ». Lui-même ne pouvait pas la réécouter !",
-    "source": "https://fr.wikipedia.org/wiki/Phonautographe",
+    "source": "https://fr.wikipedia.org/wiki/Édouard-Léon_Scott_de_Martinville",
     "theme": "Inventions"
   },
   {
@@ -572,7 +572,7 @@
     "reponse": 45,
     "unite": "ans",
     "explication": "Environ 45 ans (premier ouvre-boîte en 1855) ! En attendant, on ouvrait les conserves au marteau et au burin.",
-    "source": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+    "source": "https://en.wikipedia.org/wiki/Can_opener",
     "theme": "Inventions"
   },
   {
@@ -626,7 +626,7 @@
     "reponse": 12,
     "unite": "ans",
     "explication": "Edmond Albius avait 12 ans. Sa technique est encore utilisée dans le monde entier aujourd'hui.",
-    "source": "https://fr.wikipedia.org/wiki/Edmond_Albius",
+    "source": "https://en.wikipedia.org/wiki/Edmond_Albius",
     "theme": "Bouffe"
   },
   {
@@ -641,10 +641,10 @@
   {
     "id": "E072",
     "question": "Combien de grains de café faut-il, environ, pour un seul expresso ?",
-    "reponse": 50,
+    "reponse": 55,
     "unite": "grains",
-    "explication": "Environ 50 grains : un expresso utilise 7 à 9 g de café moulu, et un grain torréfié pèse autour de 0,15 g.",
-    "source": "https://fr.wikipedia.org/wiki/Expresso",
+    "explication": "Environ 55 grains ! Un expresso, c'est à peu près 7 g de café moulu, et un grain torréfié pèse à peine 0,13 g.",
+    "source": "https://www.tastingtable.com/992472/more-coffee-beans-go-into-a-shot-of-espresso-than-you-might-think",
     "theme": "Bouffe"
   },
   {
@@ -680,7 +680,7 @@
     "reponse": 58,
     "unite": "lettres",
     "explication": "58 lettres : Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch. Le nom a été inventé vers 1869 pour attirer les touristes à la gare !",
-    "source": "https://fr.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+    "source": "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll",
     "theme": "Langues"
   },
   {
@@ -689,7 +689,7 @@
     "reponse": 665,
     "unite": "minutes",
     "explication": "665 minutes (11 h 05) sur 3 jours ! Isner a battu Mahut 70-68 au 5e set. Le règlement a changé depuis.",
-    "source": "https://fr.wikipedia.org/wiki/Match_Isner-Mahut_au_tournoi_de_Wimbledon_2010",
+    "source": "https://fr.wikipedia.org/wiki/Match_Isner_-_Mahut_lors_du_tournoi_de_Wimbledon_2010",
     "theme": "Sport & records"
   },
   {
@@ -707,7 +707,7 @@
     "reponse": 16,
     "unite": "plumes",
     "explication": "16 plumes d'oie ou de canard. Au smash, le volant dépasse 400 km/h, record des sports de raquette.",
-    "source": "https://fr.wikipedia.org/wiki/Volant_(badminton)",
+    "source": "https://fr.wikipedia.org/wiki/Volant_(sport)",
     "theme": "Sport & records"
   },
   {
@@ -743,7 +743,7 @@
     "reponse": 42,
     "unite": "pliages",
     "explication": "Seulement 42 fois ! L'épaisseur double à chaque pli : 0,1 mm × 2⁴² ≈ 440 000 km. En vrai, impossible de dépasser une douzaine de plis.",
-    "source": "https://fr.wikipedia.org/wiki/Distance_de_la_Terre_à_la_Lune",
+    "source": "https://fr.wikipedia.org/wiki/Orbite_de_la_Lune",
     "theme": "Objets"
   },
   {
@@ -753,7 +753,7 @@
     "unite": "ans",
     "explication": "À 114 ans, dans « Vincent et moi » (1990) : la personne la plus âgée jamais apparue dans un film. Elle racontait avoir croisé Van Gogh à Arles. Elle est morte à 122 ans.",
     "source": "https://en.wikipedia.org/wiki/Jeanne_Calment",
-    "theme": "Sport & records"
+    "theme": "Cinéma"
   },
   {
     "id": "E085",
@@ -766,11 +766,11 @@
   },
   {
     "id": "E086",
-    "question": "Selon BIC, quelle longueur de trait peut tracer un seul stylo BIC Cristal ?",
+    "question": "Selon BIC, jusqu'à combien de kilomètres de trait peut tracer un seul stylo BIC Cristal ?",
     "reponse": 3,
     "unite": "km",
-    "explication": "Jusqu'à environ 3 km de trait, juste avec l'encre du petit tube transparent !",
-    "source": "https://corporate.bic.com/en-us/our-creations",
+    "explication": "Jusqu'à 3 km de trait selon BIC, juste avec l'encre du petit tube transparent !",
+    "source": "https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf",
     "theme": "Objets"
   },
   {
@@ -779,7 +779,7 @@
     "reponse": 2700,
     "unite": "litres",
     "explication": "Environ 2 700 litres, surtout pour cultiver le coton : de quoi boire pendant 2 ans et demi.",
-    "source": "https://www.worldwildlife.org/stories/the-impact-of-a-cotton-t-shirt",
+    "source": "https://assets.worldwildlife.org/www-prd/documents/WWF-Spring2014-FINAL-lowres.pdf",
     "theme": "Objets"
   },
   {
@@ -793,11 +793,11 @@
   },
   {
     "id": "E089",
-    "question": "Par forte chaleur, de combien de centimètres au maximum le sommet de la tour Eiffel peut-il pencher ?",
+    "question": "Lors de la canicule de 1976, de combien de centimètres le sommet de la tour Eiffel s'est-il incliné ?",
     "reponse": 18,
     "unite": "cm",
-    "explication": "Jusqu'à 18 cm ! Le soleil chauffe et dilate une seule face, alors la tour s'incline du côté opposé, puis se redresse en refroidissant.",
-    "source": "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/pourquoi-la-tour-eiffel-change-de-taille",
+    "explication": "18 cm, un record ! Le soleil chauffe et dilate une seule face, alors la tour penche du côté opposé, puis se redresse en refroidissant.",
+    "source": "https://www.paris.fr/pages/la-tour-eiffel-fete-ses-130-ans-6554",
     "theme": "Objets"
   },
   {
@@ -869,7 +869,7 @@
     "reponse": 2,
     "unite": "secondes",
     "explication": "Environ 2 secondes ! Louis Le Prince y filme sa famille dans un jardin anglais.",
-    "source": "https://fr.wikipedia.org/wiki/Roundhay_Garden_Scene",
+    "source": "https://fr.wikipedia.org/wiki/Une_scène_au_jardin_de_Roundhay",
     "theme": "Cinéma"
   },
   {
@@ -878,7 +878,7 @@
     "reponse": 12,
     "unite": "ans",
     "explication": "12 ans ! Le réalisateur filmait quelques jours par an pour voir son acteur principal grandir pour de vrai.",
-    "source": "https://fr.wikipedia.org/wiki/Boyhood_(film,_2014)",
+    "source": "https://en.wikipedia.org/wiki/Boyhood_(2014_film)",
     "theme": "Cinéma"
   },
   {

@@ -95,7 +95,7 @@
   const ICONES = {
     pont: '<path d="M-10 -2 H10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M-8 7 V2 Q0 -6 8 2 V7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>',
     puits: '<path d="M-9 -9 H9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M-7 -9 V1 M7 -9 V1" stroke="#fff" stroke-width="2"/><path d="M0 -9 V-4" stroke="#fff" stroke-width="1.6"/><path d="M-2.5 -4 H2.5 L2 -1 H-2 Z" fill="#fff"/><path d="M-9 1 V7 Q0 11 9 7 V1" fill="#fff"/><ellipse cx="0" cy="1" rx="9" ry="3" fill="#1E2235" stroke="#fff" stroke-width="1.6"/>',
-    pari: '<text x="0" y="7" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">?</text>',
+    pari: '<circle r="9" fill="#fff"/><circle r="9" fill="none" stroke="#8B5CF6" stroke-width="3" stroke-dasharray="3.5 3.6"/><circle r="5" fill="none" stroke="#8B5CF6" stroke-width="1.6"/><path d="M-2 0 H2 M0 -2 V2" stroke="#8B5CF6" stroke-width="1.6" stroke-linecap="round"/>',
     vol: '<path d="M-11 -3 Q-11 -7 -6 -6 Q0 -4 6 -6 Q11 -7 11 -3 Q11 5 4 4 Q0 2 -4 4 Q-11 5 -11 -3 Z" fill="#fff"/><ellipse cx="-5" cy="-1" rx="2.6" ry="2" fill="#1E2235"/><ellipse cx="5" cy="-1" rx="2.6" ry="2" fill="#1E2235"/>',
     retour: '<path d="M5 8 V-1 A5 5 0 0 0 -5 -1 V4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M-9 1 L-5 6 L-1 1" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>'
   };
@@ -170,7 +170,7 @@
         c += `<g class="case" data-i="0"><circle cx="${x}" cy="${y}" r="21" fill="#fff" stroke="#1E2235" stroke-width="3"/>
           <path d="M${x - 6} ${y + 9} V${y - 11}" stroke="#1E2235" stroke-width="2.4" stroke-linecap="round"/>
           <path d="M${x - 5} ${y - 11} H${x + 9} L${x + 6} ${y - 6.5} L${x + 9} ${y - 2} H${x - 5} Z" fill="#2E9E5B" stroke="#1E2235" stroke-width="1.4" stroke-linejoin="round"/>
-          <text x="${x}" y="${y + 36}" text-anchor="middle" class="lib-case">DÉPART</text></g>`;
+          <text x="${x + 2}" y="${y + 36}" text-anchor="middle" class="lib-case">DÉPART</text></g>`;
       } else if (i === ARRIVEE) {
         c += `<g class="case" data-i="${i}"><circle cx="${x}" cy="${y}" r="25" fill="#FFC93C" stroke="#1E2235" stroke-width="3.2"/>
           <g transform="translate(${x},${y + 9})">${deco.parasol(0, 0)}</g>
@@ -275,7 +275,7 @@
     h.setAttribute('cx', c.x); h.setAttribute('cy', c.y);
     h.setAttribute('stroke', couleur || '#fff');
     h.setAttribute('opacity', '1');
-    h.classList.add('pulse');
+    h.classList.remove('pulse'); void h.getBBox(); h.classList.add('pulse');
   }
 
   window.Plateau = {

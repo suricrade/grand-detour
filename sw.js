@@ -1,5 +1,5 @@
 /* Le Grand Détour — fonctionnement hors ligne */
-const VERSION = 'gd-v1';
+const VERSION = 'gd-v2';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'manifest.webmanifest',
   'js/verif.js', 'js/plateau.js', 'js/app.js',

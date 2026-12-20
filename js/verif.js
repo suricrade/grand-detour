@@ -94,17 +94,17 @@
     return arrondi.toLocaleString('fr-FR', { maximumFractionDigits: 3 });
   }
 
-  // Écart relatif en %, ou en années pour les dates
-  function ecart(estimation, reponse, unite) {
+  // Écart lisible : « Trop haut de 1 295 km », « Trop tôt de 12 ans », « Pile ! »
+  function ecart(estimation, reponse, unite, uniteAffichee) {
     const d = Math.abs(estimation - reponse);
-    if (unite === 'année') return { abs: d, texte: d === 0 ? 'pile !' : (d === 1 ? '1 an d\u2019écart' : formater(d) + ' ans d\u2019écart') };
-    const pct = reponse === 0 ? (d === 0 ? 0 : 100) : (d / Math.abs(reponse)) * 100;
-    let txt;
-    if (d === 0) txt = 'pile !';
-    else if (pct < 1) txt = 'moins de 1 % d\u2019écart';
-    else if (pct < 10) txt = pct.toFixed(1).replace('.', ',') + ' % d\u2019écart';
-    else txt = Math.round(pct).toLocaleString('fr-FR') + ' % d\u2019écart';
-    return { abs: d, pct, texte: txt };
+    if (d < 1e-9) return { abs: 0, texte: '🎯 Pile !' };
+    if (unite === 'année') {
+      return { abs: d, texte: (estimation < reponse ? 'Trop tôt' : 'Trop tard') + ' de ' + formater(d) + (d >= 2 ? ' ans' : ' an') };
+    }
+    const pct = reponse === 0 ? 100 : (d / Math.abs(reponse)) * 100;
+    let t = (estimation < reponse ? 'Trop bas' : 'Trop haut') + ' de ' + formater(d) + (uniteAffichee ? ' ' + uniteAffichee : '');
+    if (pct < 10) t += ' (' + (pct < 1 ? 'moins de 1' : pct.toFixed(1).replace('.', ',')) + ' %)';
+    return { abs: d, pct, texte: t };
   }
 
   // Bonus « dans le mille » : réponse exacte ou à moins de 2 % (± 2 ans pour une année)
