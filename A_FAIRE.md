@@ -51,5 +51,5 @@
 - [x] manifest + icônes + service worker (hors ligne)
 - [x] Test complet dans un navigateur iPhone simulé (Playwright)
 - [x] Dépôt GitHub (suricrade/grand-detour)
-- [ ] Activer GitHub Pages (réglage à faire par le propriétaire du dépôt)
-- [ ] Lien final + explication « Ajouter à l'écran d'accueil »
+- [x] Activer GitHub Pages (main, / root) → https://suricrade.github.io/grand-detour/
+- [x] Lien final + explication « Ajouter à l'écran d'accueil »
