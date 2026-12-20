@@ -1,0 +1,2040 @@
+[
+  {
+    "id": "L001",
+    "elements": [
+      "Ver",
+      "Tremblement",
+      "Motte",
+      "Chemin"
+    ],
+    "lien": "… de terre",
+    "acceptees": [
+      "terre",
+      "de terre"
+    ],
+    "explication": "Ver de terre, tremblement de terre, motte de terre, chemin de terre.",
+    "theme": "Langue",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L002",
+    "elements": [
+      "Lion",
+      "Balance",
+      "Vierge",
+      "Poissons"
+    ],
+    "lien": "Signes du zodiaque",
+    "acceptees": [
+      "zodiaque",
+      "signes du zodiaque",
+      "signe astrologique",
+      "signes astrologiques",
+      "astrologie",
+      "horoscope",
+      "astro"
+    ],
+    "explication": "Ce sont 4 des 12 signes du zodiaque. Toi, t'es quoi ?",
+    "theme": "Mythes & contes",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L003",
+    "elements": [
+      "Pluton",
+      "Cupidon",
+      "Neptune",
+      "Vulcain"
+    ],
+    "lien": "Dieux romains",
+    "acceptees": [
+      "dieux romains",
+      "dieu romain",
+      "divinites romaines",
+      "mythologie romaine",
+      "romains",
+      "dieux de rome"
+    ],
+    "explication": "Dieu des Enfers, de l'amour, de la mer et du feu. Pluton et Neptune ont ensuite donné leur nom à des astres.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L004",
+    "elements": [
+      "Dossier",
+      "Piédestal",
+      "Brasserie",
+      "Mainate"
+    ],
+    "lien": "Une partie du corps est cachée dans le mot",
+    "acceptees": [
+      "partie du corps cachee",
+      "parties du corps cachees",
+      "corps cache",
+      "partie du corps",
+      "parties du corps",
+      "membre cache",
+      "corps dans le mot"
+    ],
+    "explication": "DOS-sier, PIED-estal, BRAS-serie et MAIN-ate (un oiseau qui imite la voix humaine) !",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L005",
+    "elements": [
+      "Thor",
+      "Mars",
+      "Lune",
+      "Soleil"
+    ],
+    "lien": "Ils ont donné leur nom à des jours de la semaine",
+    "acceptees": [
+      "jours de la semaine",
+      "jours",
+      "semaine",
+      "noms des jours",
+      "jour de la semaine"
+    ],
+    "explication": "Thursday (le jour de Thor), mardi (Mars), lundi (Lune) et Sunday (Soleil). Et vendredi, c'est Vénus !",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L006",
+    "elements": [
+      "Cavalier",
+      "Fou",
+      "Tour",
+      "Roi"
+    ],
+    "lien": "Pièces du jeu d'échecs",
+    "acceptees": [
+      "echecs",
+      "jeu d'echecs",
+      "pieces d'echecs",
+      "pieces du jeu d'echecs"
+    ],
+    "explication": "Il ne manque que la dame et le pion pour avoir toute la troupe.",
+    "theme": "Jeux",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L007",
+    "elements": [
+      "Frigidaire",
+      "Kleenex",
+      "Bic",
+      "Scotch"
+    ],
+    "lien": "Marques devenues des noms communs",
+    "acceptees": [
+      "marques",
+      "marque",
+      "noms de marques",
+      "marques devenues noms communs",
+      "antonomase",
+      "marques deposees"
+    ],
+    "explication": "On dit « un frigo », « un kleenex », « un bic », « du scotch »… mais ce sont des marques déposées !",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L008",
+    "elements": [
+      "Silhouette",
+      "Nicotine",
+      "Béchamel",
+      "Sandwich"
+    ],
+    "lien": "Des noms de personnes devenus des noms communs",
+    "acceptees": [
+      "personnes",
+      "noms de personnes",
+      "eponymes",
+      "eponyme",
+      "noms propres",
+      "noms de famille",
+      "personnages",
+      "vraies personnes",
+      "antonomase"
+    ],
+    "explication": "Le ministre Étienne de Silhouette, le diplomate Jean Nicot (qui a rapporté le tabac en France), le marquis de Béchameil et le comte de Sandwich.",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L009",
+    "elements": [
+      "Kayak",
+      "Radar",
+      "Ressasser",
+      "Été"
+    ],
+    "lien": "Palindromes",
+    "acceptees": [
+      "palindrome",
+      "palindromes",
+      "se lisent dans les deux sens",
+      "dans les deux sens",
+      "a l'envers",
+      "se lit dans les deux sens"
+    ],
+    "explication": "Ils se lisent pareil dans les deux sens. « Ressasser » est l'un des plus longs mots palindromes du français.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L010",
+    "elements": [
+      "Cantal",
+      "Bordeaux",
+      "Champagne",
+      "Cognac"
+    ],
+    "lien": "Des noms de lieux devenus des produits",
+    "acceptees": [
+      "lieux",
+      "noms de lieux",
+      "appellations",
+      "regions",
+      "departements",
+      "villes",
+      "appellation d'origine",
+      "aoc",
+      "lieux geographiques"
+    ],
+    "explication": "Un département, deux villes et une région, devenus un fromage et trois boissons.",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L011",
+    "elements": [
+      "Mustang",
+      "Panda",
+      "Coccinelle",
+      "Picasso"
+    ],
+    "lien": "Des modèles de voitures",
+    "acceptees": [
+      "voitures",
+      "voiture",
+      "modeles de voitures",
+      "automobiles",
+      "autos",
+      "bagnoles",
+      "modeles de voiture"
+    ],
+    "explication": "Ford Mustang, Fiat Panda, Volkswagen Coccinelle et Citroën Picasso. Celle-là, elle est pour la route !",
+    "theme": "Objets",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L012",
+    "elements": [
+      "Chat",
+      "Clown",
+      "Perroquet",
+      "Globe"
+    ],
+    "lien": "Poisson-…",
+    "acceptees": [
+      "poisson",
+      "poissons"
+    ],
+    "explication": "Poisson-chat, poisson-clown, poisson-perroquet et poisson-globe (qui gonfle quand il a peur).",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L013",
+    "elements": [
+      "Mal",
+      "Fruits",
+      "Étoile",
+      "Loup"
+    ],
+    "lien": "… de mer",
+    "acceptees": [
+      "mer",
+      "de mer"
+    ],
+    "explication": "Mal de mer, fruits de mer, étoile de mer et loup de mer (un poisson, ou un vieux marin).",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L014",
+    "elements": [
+      "Dos",
+      "Raie",
+      "Mie",
+      "Sole"
+    ],
+    "lien": "Ils se prononcent (presque) comme des notes de musique",
+    "acceptees": [
+      "notes de musique",
+      "notes",
+      "gamme",
+      "do re mi",
+      "solfege",
+      "notes de la gamme"
+    ],
+    "explication": "Do, ré, mi, sol ! Il ne manque plus que « fa », « la » et « si ».",
+    "theme": "Art & musique",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L015",
+    "elements": [
+      "Banane",
+      "Aubergine",
+      "Piment",
+      "Kiwi"
+    ],
+    "lien": "Botaniquement, ce sont des baies",
+    "acceptees": [
+      "baies",
+      "baie"
+    ],
+    "explication": "Des fruits, oui… mais plus précisément des baies, pour les botanistes ! Alors que la fraise et la framboise n'en sont pas.",
+    "theme": "Nature",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L016",
+    "elements": [
+      "Autruche",
+      "Manchot",
+      "Émeu",
+      "Dodo"
+    ],
+    "lien": "Des oiseaux qui ne volent pas",
+    "acceptees": [
+      "ne volent pas",
+      "oiseaux qui ne volent pas",
+      "incapables de voler",
+      "oiseaux coureurs",
+      "sans vol",
+      "ne vole pas",
+      "peuvent pas voler"
+    ],
+    "explication": "Le dodo a disparu au XVIIe siècle. Le pingouin, lui, sait voler, contrairement au manchot !",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L017",
+    "elements": [
+      "Statue de la Liberté",
+      "Viaduc de Garabit",
+      "Pont Maria-Pia (Porto)",
+      "Observatoire de Nice"
+    ],
+    "lien": "Gustave Eiffel",
+    "acceptees": [
+      "eiffel",
+      "gustave eiffel"
+    ],
+    "explication": "Son entreprise a conçu tout ça. Pour la statue de la Liberté, il a réalisé la structure en fer cachée à l'intérieur.",
+    "theme": "Histoire",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L018",
+    "elements": [
+      "Lumière",
+      "Pathé",
+      "Méliès",
+      "Gaumont"
+    ],
+    "lien": "Pionniers du cinéma",
+    "acceptees": [
+      "cinema",
+      "pionniers du cinema",
+      "debuts du cinema",
+      "histoire du cinema",
+      "inventeurs du cinema",
+      "cineastes"
+    ],
+    "explication": "Les frères Lumière, Charles Pathé, Georges Méliès et Léon Gaumont ont fait naître le cinéma vers 1900.",
+    "theme": "Cinéma",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L019",
+    "elements": [
+      "Gaufre",
+      "Frite",
+      "Tintin",
+      "Manneken-Pis"
+    ],
+    "lien": "La Belgique",
+    "acceptees": [
+      "belgique",
+      "belge",
+      "belges",
+      "bruxelles"
+    ],
+    "explication": "Quatre stars belges, dont une petite statue qui fait pipi à Bruxelles depuis 1619.",
+    "theme": "Géographie",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L020",
+    "elements": [
+      "Saumon",
+      "Prune",
+      "Moutarde",
+      "Turquoise"
+    ],
+    "lien": "Ce sont aussi des couleurs",
+    "acceptees": [
+      "couleurs",
+      "couleur",
+      "nuances",
+      "teintes",
+      "noms de couleurs"
+    ],
+    "explication": "Un poisson, un fruit, un condiment et une pierre… qui ont tous donné leur nom à une couleur.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L021",
+    "elements": [
+      "Haka",
+      "All Blacks",
+      "Hobbiton",
+      "Maoris"
+    ],
+    "lien": "La Nouvelle-Zélande",
+    "acceptees": [
+      "nouvelle zelande",
+      "neo zelandais",
+      "nz",
+      "neozelandais"
+    ],
+    "explication": "La danse, l'équipe de rugby, le village du Seigneur des anneaux et le peuple autochtone.",
+    "theme": "Géographie",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L022",
+    "elements": [
+      "Kangourou",
+      "Koala",
+      "Wombat",
+      "Opossum"
+    ],
+    "lien": "Des marsupiaux",
+    "acceptees": [
+      "marsupiaux",
+      "marsupial",
+      "poche",
+      "ont une poche",
+      "poche ventrale"
+    ],
+    "explication": "Leurs petits finissent de grandir dans une poche. L'opossum, lui, vit en Amérique !",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L023",
+    "elements": [
+      "Milky Way",
+      "Mars",
+      "Twix",
+      "Bounty"
+    ],
+    "lien": "Des barres chocolatées",
+    "acceptees": [
+      "barres chocolatees",
+      "barre chocolatee",
+      "chocolat",
+      "barres",
+      "confiseries",
+      "friandises",
+      "barres de chocolat",
+      "mars inc",
+      "marque mars"
+    ],
+    "explication": "Deux noms tirés de l'espace… et deux barres coco ou biscuit. Toutes fabriquées par la même société : Mars !",
+    "theme": "Bouffe",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L024",
+    "elements": [
+      "Abeille",
+      "Fourmi",
+      "Termite",
+      "Guêpe"
+    ],
+    "lien": "Ils vivent en colonie autour d'une reine",
+    "acceptees": [
+      "reine",
+      "insectes sociaux",
+      "colonie",
+      "colonies",
+      "societe",
+      "ont une reine",
+      "vivent en colonie"
+    ],
+    "explication": "Ce sont des insectes sociaux : une reine pond, les ouvrières font tout le reste.",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L025",
+    "elements": [
+      "Corail",
+      "Éponge",
+      "Anémone",
+      "Hydre"
+    ],
+    "lien": "Ce sont des animaux (pas des plantes)",
+    "acceptees": [
+      "animaux",
+      "animal",
+      "ce sont des animaux",
+      "pas des plantes",
+      "invertebres",
+      "invertebre"
+    ],
+    "explication": "Ils ne bougent presque pas et ressemblent à des plantes, mais ce sont bien des animaux !",
+    "theme": "Nature",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L026",
+    "elements": [
+      "John Lennon",
+      "Gandhi",
+      "John F. Kennedy",
+      "Martin Luther King"
+    ],
+    "lien": "Ils ont été assassinés",
+    "acceptees": [
+      "assassines",
+      "assassine",
+      "assassinat",
+      "tues",
+      "morts assassines",
+      "assassinats",
+      "abattus"
+    ],
+    "explication": "Tous quatre ont été tués par balle : Gandhi en 1948, Kennedy en 1963, King en 1968, Lennon en 1980.",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L027",
+    "elements": [
+      "Gaga",
+      "Di",
+      "Oscar",
+      "Macbeth"
+    ],
+    "lien": "Lady …",
+    "acceptees": [
+      "lady"
+    ],
+    "explication": "Lady Gaga, Lady Di, Lady Oscar (le dessin animé) et Lady Macbeth (Shakespeare).",
+    "theme": "Personnages",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L028",
+    "elements": [
+      "Mont-Blanc",
+      "Paris-Brest",
+      "Religieuse",
+      "Opéra"
+    ],
+    "lien": "Des pâtisseries",
+    "acceptees": [
+      "patisseries",
+      "patisserie",
+      "gateaux",
+      "gateau",
+      "desserts",
+      "dessert"
+    ],
+    "explication": "Le Paris-Brest a la forme d'une roue de vélo, en hommage à la course cycliste Paris-Brest-Paris.",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L029",
+    "elements": [
+      "Bourguignon",
+      "Stroganoff",
+      "Wellington",
+      "Tartare"
+    ],
+    "lien": "Bœuf …",
+    "acceptees": [
+      "boeuf",
+      "du boeuf"
+    ],
+    "explication": "Bœuf bourguignon, bœuf Stroganoff, bœuf Wellington et bœuf tartare. Tous à table !",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L030",
+    "elements": [
+      "Passoire",
+      "Flûte",
+      "Salière",
+      "Filet"
+    ],
+    "lien": "Ils sont pleins de trous",
+    "acceptees": [
+      "trous",
+      "trou",
+      "troues",
+      "perces",
+      "des trous",
+      "troue"
+    ],
+    "explication": "Sans leurs trous, ils ne serviraient à rien.",
+    "theme": "Objets",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L031",
+    "elements": [
+      "Zèbre",
+      "Code-barres",
+      "Passage piéton",
+      "Marinière"
+    ],
+    "lien": "Des rayures",
+    "acceptees": [
+      "rayures",
+      "raye",
+      "rayes",
+      "bandes",
+      "rayure",
+      "zebrures",
+      "lignes"
+    ],
+    "explication": "Noir et blanc (ou bleu et blanc), tout est rayé.",
+    "theme": "Objets",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L032",
+    "elements": [
+      "Dalmatien",
+      "Léopard",
+      "Domino",
+      "Dé"
+    ],
+    "lien": "Couverts de points ou de taches",
+    "acceptees": [
+      "points",
+      "pois",
+      "taches",
+      "tachetes",
+      "a pois",
+      "tachete",
+      "taches noires",
+      "ronds"
+    ],
+    "explication": "Des points partout : pelage, jeu de société… et le dé de ce plateau !",
+    "theme": "Objets",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L033",
+    "elements": [
+      "Maïs",
+      "Vanille",
+      "Dinde",
+      "Tournesol"
+    ],
+    "lien": "Ils viennent des Amériques",
+    "acceptees": [
+      "amerique",
+      "ameriques",
+      "nouveau monde",
+      "viennent d'amerique",
+      "christophe colomb",
+      "amerique du sud",
+      "amerique centrale",
+      "amerique du nord"
+    ],
+    "explication": "Personne n'en avait vu en Europe avant le voyage de Christophe Colomb en 1492.",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L034",
+    "elements": [
+      "Ours",
+      "Marmotte",
+      "Hérisson",
+      "Loir"
+    ],
+    "lien": "Ils passent l'hiver à dormir",
+    "acceptees": [
+      "hibernation",
+      "hibernent",
+      "hiberner",
+      "dorment l'hiver",
+      "hibernant",
+      "dorment tout l'hiver",
+      "sommeil"
+    ],
+    "explication": "La marmotte peut dormir 6 mois, en ne respirant que quelques fois par minute.",
+    "theme": "Animaux",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L035",
+    "elements": [
+      "Hirondelle",
+      "Cigogne",
+      "Oie sauvage",
+      "Papillon monarque"
+    ],
+    "lien": "Ils migrent",
+    "acceptees": [
+      "migration",
+      "migrateurs",
+      "migrent",
+      "migrer",
+      "migratrices",
+      "migrateur"
+    ],
+    "explication": "Le papillon monarque parcourt jusqu'à 4 000 km entre le Canada et le Mexique.",
+    "theme": "Animaux",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L036",
+    "elements": [
+      "Caméléon",
+      "Seiche",
+      "Poulpe",
+      "Hermine"
+    ],
+    "lien": "Ils changent de couleur",
+    "acceptees": [
+      "changent de couleur",
+      "couleur",
+      "camouflage",
+      "se camouflent",
+      "change de couleur",
+      "couleurs"
+    ],
+    "explication": "L'hermine devient toute blanche en hiver (sauf le bout de la queue, qui reste noir).",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L037",
+    "elements": [
+      "Atlantide",
+      "Eldorado",
+      "Shangri-La",
+      "Camelot"
+    ],
+    "lien": "Des lieux légendaires",
+    "acceptees": [
+      "legendaires",
+      "legendes",
+      "mythiques",
+      "imaginaires",
+      "lieux imaginaires",
+      "n'existent pas",
+      "cites perdues",
+      "lieux mythiques",
+      "legende"
+    ],
+    "explication": "Une île engloutie, une cité d'or, un paradis caché dans l'Himalaya et le château du roi Arthur.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L038",
+    "elements": [
+      "Lego",
+      "Hygge",
+      "Bluetooth",
+      "La Petite Sirène"
+    ],
+    "lien": "Le Danemark",
+    "acceptees": [
+      "danemark",
+      "danois",
+      "copenhague"
+    ],
+    "explication": "Les briques, l'art d'être bien chez soi, et Bluetooth, qui doit son nom à Harald « à la dent bleue », roi viking danois du Xe siècle !",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L039",
+    "elements": [
+      "Volvo",
+      "Ikea",
+      "ABBA",
+      "Nobel"
+    ],
+    "lien": "La Suède",
+    "acceptees": [
+      "suede",
+      "suedois"
+    ],
+    "explication": "Une voiture, des meubles, un groupe disco et le prix fondé par l'inventeur de la dynamite.",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L040",
+    "elements": [
+      "Post-it",
+      "Pénicilline",
+      "Micro-ondes",
+      "Rayons X"
+    ],
+    "lien": "Inventés par accident",
+    "acceptees": [
+      "accident",
+      "par accident",
+      "hasard",
+      "par hasard",
+      "erreur",
+      "par erreur",
+      "serendipite",
+      "sans faire expres",
+      "accidentellement"
+    ],
+    "explication": "Une colle ratée, une moisissure oubliée, une barre chocolatée qui fond près d'un radar… et un écran qui s'illumine tout seul dans le labo de Röntgen en 1895.",
+    "theme": "Inventions",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L041",
+    "elements": [
+      "Sydney",
+      "New York",
+      "Zurich",
+      "Casablanca"
+    ],
+    "lien": "On les croit capitales… mais ce n'en sont pas",
+    "acceptees": [
+      "pas des capitales",
+      "pas capitales",
+      "ne sont pas des capitales",
+      "pas la capitale",
+      "pas capitale",
+      "fausses capitales",
+      "pas de capitale",
+      "pas les capitales"
+    ],
+    "explication": "Les vraies capitales : Canberra, Washington, Berne et Rabat. Et la Suisse n'a même pas de capitale officielle : Berne est la « ville fédérale » !",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L042",
+    "elements": [
+      "Istanbul",
+      "Saint-Pétersbourg",
+      "Hô-Chi-Minh-Ville",
+      "Kinshasa"
+    ],
+    "lien": "Des villes qui ont changé de nom",
+    "acceptees": [
+      "change de nom",
+      "ont change de nom",
+      "anciens noms",
+      "renommees",
+      "nouveau nom",
+      "changement de nom",
+      "renomme",
+      "renommee"
+    ],
+    "explication": "Ex-Constantinople, ex-Leningrad, ex-Saïgon et ex-Léopoldville.",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L043",
+    "elements": [
+      "Russie",
+      "Égypte",
+      "Turquie",
+      "Kazakhstan"
+    ],
+    "lien": "Des pays à cheval sur deux continents",
+    "acceptees": [
+      "deux continents",
+      "transcontinentaux",
+      "transcontinental",
+      "a cheval sur deux continents",
+      "europe et asie",
+      "2 continents"
+    ],
+    "explication": "Europe et Asie pour trois d'entre eux. L'Égypte, elle, déborde d'Afrique en Asie avec le Sinaï.",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L044",
+    "elements": [
+      "Suisse",
+      "Autriche",
+      "Bolivie",
+      "Mongolie"
+    ],
+    "lien": "Des pays sans accès à la mer",
+    "acceptees": [
+      "sans acces a la mer",
+      "enclaves",
+      "enclave",
+      "pas de mer",
+      "sans mer",
+      "pas d'acces a la mer",
+      "pas de cote",
+      "sans littoral"
+    ],
+    "explication": "Aucun n'a de côte. La Bolivie a pourtant gardé une marine, sur le lac Titicaca !",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L045",
+    "elements": [
+      "Une feuille d'érable",
+      "Un cèdre",
+      "Un aigle qui mange un serpent",
+      "La carte d'une île"
+    ],
+    "lien": "Ils sont dessinés sur des drapeaux",
+    "acceptees": [
+      "drapeaux",
+      "drapeau",
+      "sur des drapeaux",
+      "sur un drapeau"
+    ],
+    "explication": "Canada, Liban, Mexique et Chypre, l'un des rares drapeaux à montrer la carte du pays.",
+    "theme": "Géographie",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L046",
+    "elements": [
+      "Beethoven",
+      "Goya",
+      "Ronsard",
+      "Thomas Edison"
+    ],
+    "lien": "Ils étaient sourds (ou presque)",
+    "acceptees": [
+      "sourds",
+      "sourd",
+      "surdite",
+      "n'entendaient pas",
+      "malentendants",
+      "malentendant"
+    ],
+    "explication": "Beethoven a composé sa 9e symphonie sans pouvoir l'entendre.",
+    "theme": "Histoire",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L047",
+    "elements": [
+      "Ray Charles",
+      "Stevie Wonder",
+      "Homère",
+      "Louis Braille"
+    ],
+    "lien": "Ils étaient aveugles",
+    "acceptees": [
+      "aveugles",
+      "aveugle",
+      "cecite",
+      "non voyants",
+      "ne voyaient pas",
+      "non voyant"
+    ],
+    "explication": "Louis Braille a perdu la vue à 3 ans et inventé son alphabet à 15 ans.",
+    "theme": "Personnages",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L048",
+    "elements": [
+      "Léonard de Vinci",
+      "Jimi Hendrix",
+      "Barack Obama",
+      "Paul McCartney"
+    ],
+    "lien": "Ils sont gauchers",
+    "acceptees": [
+      "gauchers",
+      "gaucher",
+      "main gauche"
+    ],
+    "explication": "Environ 1 personne sur 10 est gauchère. Hendrix jouait sur une guitare de droitier retournée.",
+    "theme": "Personnages",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L049",
+    "elements": [
+      "Marie Curie",
+      "Simone Veil",
+      "Joséphine Baker",
+      "Alexandre Dumas"
+    ],
+    "lien": "Ils sont entrés au Panthéon",
+    "acceptees": [
+      "pantheon",
+      "au pantheon",
+      "enterres au pantheon",
+      "inhumes au pantheon"
+    ],
+    "explication": "Le monument des « grands hommes »… et de quelques grandes femmes. Joséphine Baker y a un cercueil symbolique rempli de terre : son corps est resté à Monaco.",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L050",
+    "elements": [
+      "Sudoku",
+      "Karaoké",
+      "Emoji",
+      "Tsunami"
+    ],
+    "lien": "Des mots japonais",
+    "acceptees": [
+      "japonais",
+      "japon",
+      "mots japonais",
+      "viennent du japon",
+      "origine japonaise"
+    ],
+    "explication": "Karaoké veut dire « orchestre vide ». Emoji : « image » + « caractère ».",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L051",
+    "elements": [
+      "Algèbre",
+      "Sucre",
+      "Zéro",
+      "Magasin"
+    ],
+    "lien": "Des mots venus de l'arabe",
+    "acceptees": [
+      "arabe",
+      "mots arabes",
+      "origine arabe",
+      "viennent de l'arabe",
+      "langue arabe"
+    ],
+    "explication": "Al-jabr, sukkar, sifr, makhzan : le français a emprunté des centaines de mots à l'arabe.",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L052",
+    "elements": [
+      "Chocolat",
+      "Tomate",
+      "Avocat",
+      "Coyote"
+    ],
+    "lien": "Des mots venus de la langue des Aztèques",
+    "acceptees": [
+      "azteque",
+      "azteques",
+      "nahuatl",
+      "mexique",
+      "mexicain",
+      "langue azteque",
+      "amerique",
+      "ameriques",
+      "amerique centrale",
+      "nouveau monde"
+    ],
+    "explication": "Xocolatl, tomatl, ahuacatl, coyotl : ils viennent du nahuatl, la langue des Aztèques.",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L053",
+    "elements": [
+      "Zorro",
+      "Batman",
+      "Spider-Man",
+      "Fantômette"
+    ],
+    "lien": "Des héros masqués",
+    "acceptees": [
+      "masque",
+      "masques",
+      "masques",
+      "portent un masque",
+      "heros masques",
+      "super heros",
+      "justiciers",
+      "identite secrete",
+      "superheros"
+    ],
+    "explication": "Quatre justiciers qui cachent leur visage (et leur identité secrète).",
+    "theme": "Personnages",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L054",
+    "elements": [
+      "Hansel et Gretel",
+      "Les Musiciens de Brême",
+      "Le Roi Grenouille",
+      "Tom Pouce"
+    ],
+    "lien": "Des contes des frères Grimm",
+    "acceptees": [
+      "grimm",
+      "freres grimm"
+    ],
+    "explication": "Des contes, oui… mais de qui ? Jacob et Wilhelm Grimm, qui ont recueilli plus de 200 contes populaires allemands au XIXe siècle.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L055",
+    "elements": [
+      "Pinocchio",
+      "Cyrano de Bergerac",
+      "Éléphant",
+      "Nasique"
+    ],
+    "lien": "Un très long nez",
+    "acceptees": [
+      "nez",
+      "long nez",
+      "grand nez",
+      "gros nez",
+      "nez long"
+    ],
+    "explication": "Le nasique est un singe de Bornéo au nez géant. « C'est un roc ! C'est un pic ! C'est un cap ! »",
+    "theme": "Personnages",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L056",
+    "elements": [
+      "Superman",
+      "Siegfried",
+      "Smaug",
+      "Achille"
+    ],
+    "lien": "Invincibles… sauf un seul point faible",
+    "acceptees": [
+      "point faible",
+      "faiblesse",
+      "talon d'achille",
+      "invincibles",
+      "invulnerables",
+      "point faible secret",
+      "seule faiblesse",
+      "invincible",
+      "invulnerable"
+    ],
+    "explication": "La kryptonite, une feuille de tilleul dans le dos, une écaille manquante et le célèbre talon.",
+    "theme": "Mythes & contes",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L057",
+    "elements": [
+      "Rouen",
+      "Orléans",
+      "Compiègne",
+      "Reims"
+    ],
+    "lien": "Jeanne d'Arc",
+    "acceptees": [
+      "jeanne d'arc",
+      "jeanne",
+      "la pucelle",
+      "pucelle d'orleans"
+    ],
+    "explication": "Elle libère Orléans, fait sacrer le roi à Reims, est capturée à Compiègne et brûlée à Rouen.",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L058",
+    "elements": [
+      "Peigne",
+      "Scie",
+      "Fermeture éclair",
+      "Râteau"
+    ],
+    "lien": "Ils ont des dents",
+    "acceptees": [
+      "dents",
+      "dent",
+      "ont des dents"
+    ],
+    "explication": "Aucun ne mord, mais tous ont des dents !",
+    "theme": "Objets",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L059",
+    "elements": [
+      "Bouteille",
+      "Chemise",
+      "Montagne",
+      "Fémur"
+    ],
+    "lien": "Ils ont un col",
+    "acceptees": [
+      "col",
+      "cols",
+      "un col"
+    ],
+    "explication": "Le col de la bouteille, de la chemise, de la montagne… et du fémur, souvent fracturé chez les personnes âgées.",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L060",
+    "elements": [
+      "Pomme de terre",
+      "Ouragan",
+      "Bouillon",
+      "Emmental"
+    ],
+    "lien": "Ils ont des « yeux »",
+    "acceptees": [
+      "yeux",
+      "oeil",
+      "ont des yeux",
+      "des yeux"
+    ],
+    "explication": "Les germes de la patate, le centre calme du cyclone, les ronds de gras et les trous du fromage.",
+    "theme": "Langue",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L061",
+    "elements": [
+      "Avion",
+      "Moulin",
+      "Nez",
+      "Voiture"
+    ],
+    "lien": "Ils ont des ailes",
+    "acceptees": [
+      "ailes",
+      "aile",
+      "des ailes"
+    ],
+    "explication": "Les ailes du nez, ce sont les côtés des narines. Celles de la voiture, ce sont les côtés de la carrosserie.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L062",
+    "elements": [
+      "Pas de deux",
+      "Entrechat",
+      "Arabesque",
+      "Pointes"
+    ],
+    "lien": "La danse classique",
+    "acceptees": [
+      "danse",
+      "danse classique",
+      "ballet",
+      "danseuse",
+      "danseurs"
+    ],
+    "explication": "Termes de ballet : l'entrechat est un saut où les pieds se croisent plusieurs fois en l'air.",
+    "theme": "Art & musique",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L063",
+    "elements": [
+      "Les Dents de la mer",
+      "E.T.",
+      "Jurassic Park",
+      "Indiana Jones"
+    ],
+    "lien": "Steven Spielberg",
+    "acceptees": [
+      "spielberg",
+      "steven spielberg",
+      "john williams",
+      "williams"
+    ],
+    "explication": "Quatre succès du même réalisateur (il a signé les quatre premiers Indiana Jones). Et tous ont une musique de John Williams !",
+    "theme": "Cinéma",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L064",
+    "elements": [
+      "Charlot",
+      "Mr Bean",
+      "Pingu",
+      "Shaun le mouton"
+    ],
+    "lien": "Ils ne parlent (presque) jamais",
+    "acceptees": [
+      "muets",
+      "muet",
+      "ne parlent pas",
+      "sans parole",
+      "silencieux",
+      "sans dialogue",
+      "pas de dialogue",
+      "sans paroles",
+      "parlent pas"
+    ],
+    "explication": "Des stars de l'humour sans dialogue, comprises dans le monde entier.",
+    "theme": "Cinéma",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L065",
+    "elements": [
+      "Milou",
+      "Idéfix",
+      "Snoopy",
+      "Pluto"
+    ],
+    "lien": "Des chiens célèbres",
+    "acceptees": [
+      "chiens",
+      "chien",
+      "toutous"
+    ],
+    "explication": "Les compagnons de Tintin, d'Obélix, de Charlie Brown et de Mickey.",
+    "theme": "Personnages",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L066",
+    "elements": [
+      "Vert",
+      "Noir",
+      "Blanc",
+      "Oolong"
+    ],
+    "lien": "Des sortes de thé",
+    "acceptees": [
+      "the",
+      "thes",
+      "sortes de the",
+      "types de the"
+    ],
+    "explication": "Toutes viennent de la même plante ! Seule la façon de traiter les feuilles change.",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L067",
+    "elements": [
+      "Tajine",
+      "Paella",
+      "Cassoulet",
+      "Terrine"
+    ],
+    "lien": "Le plat porte le nom de son récipient",
+    "acceptees": [
+      "recipient",
+      "recipients",
+      "nom du recipient",
+      "ustensile",
+      "ustensiles"
+    ],
+    "explication": "Tajine et terrine sont des plats en terre, la paella est une poêle, et le cassoulet vient de la « cassole ».",
+    "theme": "Bouffe",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L068",
+    "elements": [
+      "Hamburger",
+      "Frankfurter",
+      "Berliner",
+      "Wiener"
+    ],
+    "lien": "Ils portent un nom de ville",
+    "acceptees": [
+      "villes",
+      "noms de villes",
+      "nom de ville",
+      "ville",
+      "habitants",
+      "habitants de villes",
+      "allemand"
+    ],
+    "explication": "Hambourg, Francfort, Berlin et Vienne (Wien). En allemand, ces mots désignent aussi les habitants : « Ich bin ein Berliner » !",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L069",
+    "elements": [
+      "Hoquet",
+      "Bâillement",
+      "Éternuement",
+      "Frisson"
+    ],
+    "lien": "Des réflexes qu'on ne contrôle pas",
+    "acceptees": [
+      "reflexes",
+      "reflexe",
+      "involontaires",
+      "involontaire",
+      "reflexes involontaires",
+      "on ne controle pas"
+    ],
+    "explication": "Le corps les déclenche tout seul : on peut parfois les freiner, rarement les arrêter. Et le bâillement est contagieux… tu viens d'y penser, hein ?",
+    "theme": "Corps humain",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L070",
+    "elements": [
+      "SOS",
+      "Mayday",
+      "Pan-pan",
+      "Fusée rouge"
+    ],
+    "lien": "Des signaux de détresse",
+    "acceptees": [
+      "detresse",
+      "signaux de detresse",
+      "appel a l'aide",
+      "au secours",
+      "secours",
+      "urgence",
+      "appels a l'aide",
+      "signal de detresse"
+    ],
+    "explication": "« Mayday » vient du français « (venez) m'aider » ! « Pan-pan » (de « panne ») signale une urgence moins grave.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L071",
+    "elements": [
+      "Abracadabra",
+      "Sésame",
+      "Expelliarmus",
+      "Bibbidi-bobbidi-boo"
+    ],
+    "lien": "Des formules magiques",
+    "acceptees": [
+      "formules magiques",
+      "formule magique",
+      "magie",
+      "incantations",
+      "sorts",
+      "mots magiques",
+      "sortileges",
+      "formules"
+    ],
+    "explication": "Celle d'un magicien, d'Ali Baba, d'Harry Potter et de la marraine de Cendrillon.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L072",
+    "elements": [
+      "Nike",
+      "Ajax",
+      "Pandora",
+      "Midas"
+    ],
+    "lien": "Des marques aux noms tirés de la mythologie grecque",
+    "acceptees": [
+      "mythologie",
+      "mythologie grecque",
+      "grecs",
+      "grec",
+      "mythes",
+      "legendes grecques",
+      "grece antique",
+      "personnages mythologiques",
+      "marques mythologiques"
+    ],
+    "explication": "La déesse de la victoire, un héros de la guerre de Troie, la première femme et le roi qui changeait tout en or.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L073",
+    "elements": [
+      "Ortie",
+      "Oursin",
+      "Scorpion",
+      "Cactus"
+    ],
+    "lien": "Ça pique !",
+    "acceptees": [
+      "piquent",
+      "pique",
+      "piqure",
+      "piquant",
+      "piquants",
+      "ca pique",
+      "piquer"
+    ],
+    "explication": "Quatre bonnes raisons de regarder où on met les mains.",
+    "theme": "Nature",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L074",
+    "elements": [
+      "Luciole",
+      "Ver luisant",
+      "Baudroie abyssale",
+      "Plancton"
+    ],
+    "lien": "Ils produisent leur propre lumière",
+    "acceptees": [
+      "lumiere",
+      "bioluminescence",
+      "bioluminescents",
+      "brillent",
+      "lumineux",
+      "produisent de la lumiere",
+      "phosphorescents",
+      "luminescents",
+      "brillent dans le noir"
+    ],
+    "explication": "C'est la bioluminescence. La baudroie des abysses agite une petite lampe pour attirer ses proies, et certains planctons font briller les vagues la nuit.",
+    "theme": "Nature",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L075",
+    "elements": [
+      "Hippocampe",
+      "Manchot empereur",
+      "Nandou",
+      "Crapaud accoucheur"
+    ],
+    "lien": "C'est le père qui s'occupe des œufs",
+    "acceptees": [
+      "pere",
+      "peres",
+      "papa",
+      "papas",
+      "male",
+      "males",
+      "le male",
+      "le pere",
+      "les males"
+    ],
+    "explication": "L'hippocampe mâle porte les œufs dans une poche, et le manchot empereur les couve sur ses pattes tout l'hiver.",
+    "theme": "Animaux",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L076",
+    "elements": [
+      "Chauve-souris",
+      "Dauphin",
+      "Cachalot",
+      "Salangane"
+    ],
+    "lien": "Ils se repèrent grâce à l'écho",
+    "acceptees": [
+      "echolocation",
+      "echolocalisation",
+      "sonar",
+      "ultrasons",
+      "echo",
+      "echos",
+      "ondes sonores"
+    ],
+    "explication": "C'est l'écholocalisation : un cri, un écho, et ils « voient » avec les oreilles. La salangane est un oiseau d'Asie.",
+    "theme": "Animaux",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L077",
+    "elements": [
+      "Napoléon",
+      "Victor Hugo",
+      "Dante",
+      "Ovide"
+    ],
+    "lien": "Ils ont vécu en exil",
+    "acceptees": [
+      "exil",
+      "exiles",
+      "exile",
+      "bannis",
+      "banni",
+      "en exil"
+    ],
+    "explication": "Sainte-Hélène, Guernesey, loin de Florence, et au bord de la mer Noire.",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L078",
+    "elements": [
+      "Neil Armstrong",
+      "Youri Gagarine",
+      "Roald Amundsen",
+      "Edmund Hillary"
+    ],
+    "lien": "Les premiers (sur la Lune, dans l'espace, au pôle Sud, sur l'Everest)",
+    "acceptees": [
+      "premiers",
+      "premier",
+      "pionniers",
+      "les premiers",
+      "records",
+      "premieres fois",
+      "explorateurs",
+      "explorateur",
+      "conquerants"
+    ],
+    "explication": "Premier pas sur la Lune (1969), premier humain dans l'espace (1961), au pôle Sud (1911), sur l'Everest (1953).",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L079",
+    "elements": [
+      "Ève",
+      "Blanche-Neige",
+      "Guillaume Tell",
+      "Isaac Newton"
+    ],
+    "lien": "Une pomme",
+    "acceptees": [
+      "pomme",
+      "pommes"
+    ],
+    "explication": "Le fruit défendu, la pomme empoisonnée, celle sur la tête du fils et celle qui tombe de l'arbre.",
+    "theme": "Mythes & contes",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L080",
+    "elements": [
+      "Cendrillon",
+      "Le Chat botté",
+      "Dorothy (Le Magicien d'Oz)",
+      "Hermès"
+    ],
+    "lien": "Des chaussures célèbres",
+    "acceptees": [
+      "chaussures",
+      "chaussure",
+      "souliers",
+      "soulier"
+    ],
+    "explication": "Pantoufle de verre, bottes, souliers de rubis et sandales ailées du messager des dieux.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L081",
+    "elements": [
+      "Raiponce",
+      "Samson",
+      "Méduse",
+      "Lady Godiva"
+    ],
+    "lien": "Leurs cheveux",
+    "acceptees": [
+      "cheveux",
+      "chevelure",
+      "cheveu",
+      "coiffure"
+    ],
+    "explication": "Une tresse-échelle, une force qui disparaît avec la coupe, des serpents et une nudité cachée par sa chevelure.",
+    "theme": "Mythes & contes",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L082",
+    "elements": [
+      "Hulk",
+      "Shrek",
+      "Yoda",
+      "Kermit"
+    ],
+    "lien": "Ils sont verts",
+    "acceptees": [
+      "vert",
+      "verts",
+      "verte",
+      "couleur verte"
+    ],
+    "explication": "Un savant en colère, un ogre, un maître Jedi et une grenouille.",
+    "theme": "Personnages",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L083",
+    "elements": [
+      "Ulysse",
+      "Phileas Fogg",
+      "Marco Polo",
+      "Christophe Colomb"
+    ],
+    "lien": "De grands voyageurs",
+    "acceptees": [
+      "voyages",
+      "voyage",
+      "voyageurs",
+      "voyageur",
+      "explorateurs",
+      "tour du monde",
+      "grands voyages"
+    ],
+    "explication": "Dix ans pour rentrer chez soi, 80 jours pour faire le tour du monde… et on se plaint d'un trajet en voiture !",
+    "theme": "Histoire",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L084",
+    "elements": [
+      "Robinson Crusoé",
+      "Seul au monde",
+      "Koh-Lanta",
+      "Le Lagon bleu"
+    ],
+    "lien": "Naufragés sur une île",
+    "acceptees": [
+      "ile",
+      "ile deserte",
+      "naufrages",
+      "naufrage",
+      "iles desertes",
+      "naufrage sur une ile",
+      "survie"
+    ],
+    "explication": "Le roman, le film avec Tom Hanks et son ballon Wilson, l'émission et le film culte des années 80.",
+    "theme": "Cinéma",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L085",
+    "elements": [
+      "Babel",
+      "Pise",
+      "Londres",
+      "Contrôle"
+    ],
+    "lien": "Tour de …",
+    "acceptees": [
+      "tour",
+      "tours",
+      "tour de"
+    ],
+    "explication": "La tour de Babel, la tour de Pise, la tour de Londres et la tour de contrôle.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L086",
+    "elements": [
+      "Main",
+      "Foudre",
+      "Cœur",
+      "Fil"
+    ],
+    "lien": "Coup de …",
+    "acceptees": [
+      "coup",
+      "coup de"
+    ],
+    "explication": "Un coup de main, un coup de foudre, un coup de cœur et un coup de fil.",
+    "theme": "Langue",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L087",
+    "elements": [
+      "Lampe",
+      "Argent",
+      "Livre",
+      "Couteau"
+    ],
+    "lien": "… de poche",
+    "acceptees": [
+      "poche",
+      "de poche"
+    ],
+    "explication": "Ils tiennent tous dans une poche.",
+    "theme": "Langue",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L088",
+    "elements": [
+      "Arc",
+      "Gratte",
+      "Bleu",
+      "Septième"
+    ],
+    "lien": "Ciel",
+    "acceptees": [
+      "ciel"
+    ],
+    "explication": "Arc-en-ciel, gratte-ciel, bleu ciel et septième ciel.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L089",
+    "elements": [
+      "Pause",
+      "Crème",
+      "Filtre",
+      "Grain"
+    ],
+    "lien": "Café",
+    "acceptees": [
+      "cafe",
+      "du cafe"
+    ],
+    "explication": "Pause-café, café crème, café filtre, grain de café. Le carburant des longs trajets.",
+    "theme": "Bouffe",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L090",
+    "elements": [
+      "Clair",
+      "Miel",
+      "Croissant",
+      "Demi"
+    ],
+    "lien": "Lune",
+    "acceptees": [
+      "lune"
+    ],
+    "explication": "Clair de lune, lune de miel, croissant de lune, demi-lune.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L091",
+    "elements": [
+      "Papillon",
+      "Brasse",
+      "Crawl",
+      "Coulée"
+    ],
+    "lien": "La natation",
+    "acceptees": [
+      "natation",
+      "nages",
+      "nage",
+      "piscine",
+      "styles de nage",
+      "nager"
+    ],
+    "explication": "Trois nages et la coulée, cette glisse sous l'eau après le plongeon. Le papillon est la nage la plus épuisante.",
+    "theme": "Sport",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L092",
+    "elements": [
+      "Château",
+      "Ratatouille",
+      "Bouclier",
+      "Poubelle"
+    ],
+    "lien": "Un animal est caché dans le mot",
+    "acceptees": [
+      "animal cache",
+      "animaux caches",
+      "contient un animal",
+      "animal dedans",
+      "un animal dedans",
+      "animal dans le mot",
+      "animaux dans les mots"
+    ],
+    "explication": "CHAT-eau, RAT-atouille, BOUC-lier et POU-belle !",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L093",
+    "elements": [
+      "Birdie",
+      "Eagle",
+      "Albatros",
+      "Bogey"
+    ],
+    "lien": "Le golf",
+    "acceptees": [
+      "golf"
+    ],
+    "explication": "Des scores au golf : un coup de moins que prévu (birdie), deux (eagle), trois (albatros), un de plus (bogey).",
+    "theme": "Sport",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L094",
+    "elements": [
+      "Essai",
+      "Mêlée",
+      "Touche",
+      "Drop"
+    ],
+    "lien": "Le rugby",
+    "acceptees": [
+      "rugby"
+    ],
+    "explication": "Le vocabulaire du rugby, où on marque en écrasant le ballon… ou en tapant entre les poteaux.",
+    "theme": "Sport",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L095",
+    "elements": [
+      "Laïka",
+      "Félicette",
+      "Ham",
+      "Belka"
+    ],
+    "lien": "Des animaux partis dans l'espace",
+    "acceptees": [
+      "espace",
+      "animaux dans l'espace",
+      "astronautes",
+      "cosmonautes",
+      "animaux de l'espace",
+      "animaux cosmonautes",
+      "animaux astronautes",
+      "fusee"
+    ],
+    "explication": "Une chienne russe, une chatte française (1963), un chimpanzé américain et une autre chienne russe.",
+    "theme": "Espace",
+    "difficulte": "difficile"
+  },
+  {
+    "id": "L096",
+    "elements": [
+      "Ganymède",
+      "Europe",
+      "Io",
+      "Callisto"
+    ],
+    "lien": "Les lunes de Jupiter",
+    "acceptees": [
+      "jupiter",
+      "lunes de jupiter",
+      "satellites de jupiter",
+      "lunes",
+      "satellites"
+    ],
+    "explication": "Les quatre grosses lunes de Jupiter, découvertes par Galilée en 1610. Ganymède est plus grande que Mercure !",
+    "theme": "Espace",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L097",
+    "elements": [
+      "Ville éternelle",
+      "Ville lumière",
+      "Grosse Pomme",
+      "Ville rose"
+    ],
+    "lien": "Des surnoms de villes",
+    "acceptees": [
+      "surnoms de villes",
+      "surnoms",
+      "surnom",
+      "villes",
+      "surnom de ville"
+    ],
+    "explication": "Rome, Paris, New York et Toulouse.",
+    "theme": "Géographie",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L098",
+    "elements": [
+      "Montre",
+      "Pin",
+      "Couturière",
+      "Seringue"
+    ],
+    "lien": "Des aiguilles",
+    "acceptees": [
+      "aiguille",
+      "aiguilles"
+    ],
+    "explication": "Les aiguilles de la montre, du pin, de la couturière et de la seringue.",
+    "theme": "Langue",
+    "difficulte": "moyen"
+  },
+  {
+    "id": "L099",
+    "elements": [
+      "Clavier",
+      "Télécommande",
+      "Calculatrice",
+      "Accordéon"
+    ],
+    "lien": "Ils ont des touches",
+    "acceptees": [
+      "touches",
+      "touche",
+      "boutons",
+      "des touches"
+    ],
+    "explication": "Un accordéon peut avoir plus de 100 boutons et touches.",
+    "theme": "Objets",
+    "difficulte": "facile"
+  },
+  {
+    "id": "L100",
+    "elements": [
+      "Marie-Antoinette",
+      "Louis XVI",
+      "Robespierre",
+      "Danton"
+    ],
+    "lien": "Ils ont été guillotinés",
+    "acceptees": [
+      "guillotines",
+      "guillotine",
+      "decapites",
+      "executes",
+      "revolution",
+      "revolution francaise",
+      "coupes la tete",
+      "decapite"
+    ],
+    "explication": "Tous exécutés pendant la Révolution française, en 1793 et 1794. Robespierre avait lui-même fait guillotiner Danton.",
+    "theme": "Histoire",
+    "difficulte": "facile"
+  }
+]

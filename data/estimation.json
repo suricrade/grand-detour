@@ -1,0 +1,902 @@
+[
+  {
+    "id": "E001",
+    "question": "Environ combien de litres de salive un humain produit-il au cours de sa vie ?",
+    "reponse": 30000,
+    "unite": "litres",
+    "explication": "Entre 0,5 et 1,5 litre par jour ! Sur 80 ans, de quoi remplir une petite piscine.",
+    "source": "https://www.e-sante.fr/la-salive-en-5-questionsreponses/actualite/615174",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E002",
+    "question": "Combien d'os possède un nouveau-né ?",
+    "reponse": 300,
+    "unite": "os",
+    "explication": "Environ 300 ! Beaucoup se soudent en grandissant : un adulte n'en a plus que 206.",
+    "source": "https://fr.wikipedia.org/wiki/Squelette_humain",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E003",
+    "question": "Déroulé bout à bout, l'ADN contenu dans UNE seule de tes cellules mesurerait combien de centimètres ?",
+    "reponse": 200,
+    "unite": "cm",
+    "explication": "Environ 2 mètres ! Le tout est enroulé comme une pelote ultra-serrée dans un noyau de quelques millièmes de millimètre.",
+    "source": "https://www.sciencefocus.com/the-human-body/how-long-is-your-dna",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E004",
+    "question": "Combien de fois ton cœur bat-il en une journée ?",
+    "reponse": 100000,
+    "unite": "battements",
+    "explication": "≈ 70 battements par minute × 1 440 minutes ≈ 100 000. Sans jamais prendre de pause.",
+    "source": "https://fr.wikipedia.org/wiki/Fréquence_cardiaque",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E005",
+    "question": "En 1964, pour un concours scientifique, un lycéen américain est resté éveillé combien d'heures d'affilée ?",
+    "reponse": 264,
+    "unite": "heures",
+    "explication": "Randy Gardner, 17 ans : 264 heures, soit 11 jours ! Le Guinness ne suit plus ce genre de record, jugé trop dangereux.",
+    "source": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E006",
+    "question": "Combien d'os y a-t-il dans UNE seule main (poignet compris) ?",
+    "reponse": 27,
+    "unite": "os",
+    "explication": "27 ! Avec les pieds (26 chacun), mains et pieds regroupent plus de la moitié des os du corps.",
+    "source": "https://fr.wikipedia.org/wiki/Main",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E007",
+    "question": "Record du hoquet : pendant combien d'années un homme a-t-il hoqueté sans arrêt ?",
+    "reponse": 68,
+    "unite": "ans",
+    "explication": "L'Américain Charles Osborne a eu le hoquet de 1922 à 1990. Il s'est arrêté tout seul, un an avant sa mort.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Osborne_(hiccups)",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E008",
+    "question": "Combien de millimètres mesure l'étrier, le plus petit os du corps humain ?",
+    "reponse": 3,
+    "unite": "mm",
+    "explication": "Environ 3 mm, la taille d'un grain de riz. Il se trouve dans l'oreille et transmet les sons.",
+    "source": "https://fr.wikipedia.org/wiki/Étrier_(anatomie)",
+    "theme": "Corps humain"
+  },
+  {
+    "id": "E009",
+    "question": "Combien pèse le cœur d'une baleine bleue ?",
+    "reponse": 180,
+    "unite": "kg",
+    "explication": "Environ 180 kg, autant que deux humains adultes. C'est le plus gros cœur du règne animal.",
+    "source": "https://en.wikipedia.org/wiki/Blue_whale",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E010",
+    "question": "Quel âge avait le plus vieux requin du Groenland étudié par des scientifiques ?",
+    "reponse": 392,
+    "unite": "ans",
+    "explication": "Environ 392 ans (± 120) ! Il serait né avant Louis XIV. C'est le vertébré qui vit le plus longtemps.",
+    "source": "https://fr.wikipedia.org/wiki/Requin_du_Groenland",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E011",
+    "question": "Combien de pattes possède le mille-pattes record, décrit en Australie en 2021 ?",
+    "reponse": 1306,
+    "unite": "pattes",
+    "explication": "1 306 pattes ! Eumillipes persephone est le premier « mille-pattes » qui en a vraiment plus de mille.",
+    "source": "https://en.wikipedia.org/wiki/Eumillipes_persephone",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E012",
+    "question": "Combien de vertèbres compte le cou d'une girafe ?",
+    "reponse": 7,
+    "unite": "vertèbres",
+    "explication": "7, exactement comme nous ! Sauf que chacune peut mesurer plus de 25 cm.",
+    "source": "https://fr.wikipedia.org/wiki/Girafe",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E013",
+    "question": "Combien pèse le cerveau d'un cachalot, environ ?",
+    "reponse": 8,
+    "unite": "kg",
+    "explication": "Environ 8 kg, le plus gros cerveau du règne animal. Le nôtre pèse environ 1,3 kg.",
+    "source": "https://fr.wikipedia.org/wiki/Cachalot",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E014",
+    "question": "Combien de kilomètres parcourt en moyenne une sterne arctique en un an de migration ?",
+    "reponse": 70900,
+    "unite": "km",
+    "explication": "En moyenne 70 900 km, du pôle Nord au pôle Sud et retour. Le plus long voyage animal connu.",
+    "source": "https://fr.wikipedia.org/wiki/Sterne_arctique",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E015",
+    "question": "Combien de mois dure la grossesse d'une éléphante ?",
+    "reponse": 22,
+    "unite": "mois",
+    "explication": "Environ 22 mois, record chez les mammifères ! Le petit pèse autour de 100 kg à la naissance.",
+    "source": "https://fr.wikipedia.org/wiki/Éléphant_d'Afrique",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E016",
+    "question": "Combien de cœurs a une pieuvre ?",
+    "reponse": 3,
+    "unite": "cœurs",
+    "explication": "3 cœurs ! Deux pour les branchies, un pour le reste du corps. Et son sang est bleu.",
+    "source": "https://fr.wikipedia.org/wiki/Octopoda",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E017",
+    "question": "Quelle vitesse a atteint un faucon pèlerin en piqué, lors du record homologué par le Guinness ?",
+    "reponse": 389,
+    "unite": "km/h",
+    "explication": "389 km/h, mesurés en 1999 sur un faucon dressé lâché depuis un avion. L'animal le plus rapide du monde !",
+    "source": "https://www.guinnessworldrecords.com/world-records/70929-fastest-bird-diving",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E018",
+    "question": "Combien pèse un bébé panda géant à la naissance ?",
+    "reponse": 100,
+    "unite": "grammes",
+    "explication": "Environ 100 g, le poids d'une tablette de chocolat… soit environ 900 fois moins que sa mère !",
+    "source": "https://fr.wikipedia.org/wiki/Panda_géant",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E019",
+    "question": "Combien d'yeux possède une abeille ?",
+    "reponse": 5,
+    "unite": "yeux",
+    "explication": "5 ! Deux gros yeux à facettes et trois petits yeux simples sur le dessus de la tête.",
+    "source": "https://fr.wikipedia.org/wiki/Abeille",
+    "theme": "Animaux"
+  },
+  {
+    "id": "E020",
+    "question": "Quelle température atteint l'air traversé par un éclair ?",
+    "reponse": 30000,
+    "unite": "°C",
+    "explication": "Environ 30 000 °C : cinq fois plus chaud que la surface du Soleil !",
+    "source": "https://fr.wikipedia.org/wiki/Éclair_(météorologie)",
+    "theme": "Nature"
+  },
+  {
+    "id": "E021",
+    "question": "Selon les estimations, combien de litres d'eau faut-il en moyenne pour produire 1 kg de bœuf ?",
+    "reponse": 15400,
+    "unite": "litres",
+    "explication": "Environ 15 400 L, surtout pour faire pousser ce que mange l'animal. Pour 1 kg de blé : environ 1 800 L.",
+    "source": "https://www.unccd.int/resources/unccd-library/which-foods-need-most-water-produce",
+    "theme": "Nature"
+  },
+  {
+    "id": "E022",
+    "question": "Environ quel âge a Mathusalem, un pin de Californie parmi les plus vieux arbres vivants ?",
+    "reponse": 4850,
+    "unite": "ans",
+    "explication": "Environ 4 850 ans : il a germé vers 2833 av. J.-C., avant les pyramides de Gizeh ! Son emplacement exact est gardé secret.",
+    "source": "https://fr.wikipedia.org/wiki/Mathusalem_(arbre)",
+    "theme": "Nature"
+  },
+  {
+    "id": "E023",
+    "question": "Quel est le record de froid mesuré par une station météo, en degrés sous zéro ?",
+    "reponse": 89.2,
+    "unite": "°C sous zéro",
+    "explication": "−89,2 °C, le 21 juillet 1983, à la station russe Vostok, en Antarctique. Des satellites ont repéré près de −98 °C dans des creux de neige, mais sans thermomètre officiel.",
+    "source": "https://fr.wikipedia.org/wiki/Station_Vostok",
+    "theme": "Nature"
+  },
+  {
+    "id": "E024",
+    "question": "En 1958 en Alaska, un mégatsunami a projeté l'eau jusqu'à quelle hauteur sur la montagne d'en face ?",
+    "reponse": 524,
+    "unite": "mètres",
+    "explication": "524 m, plus haut que la tour Eiffel ! Un éboulement géant dans la baie Lituya a lancé la vague, qui a arraché la forêt jusqu'à cette altitude.",
+    "source": "https://science.nasa.gov/earth/earth-observatory/lituya-bays-apocalyptic-wave-147557/",
+    "theme": "Nature"
+  },
+  {
+    "id": "E025",
+    "question": "Combien de tonnes d'eau contient un petit nuage cumulus d'environ 1 km de côté ?",
+    "reponse": 500,
+    "unite": "tonnes",
+    "explication": "Environ 500 tonnes, le poids de 100 éléphants ! Il flotte parce que ses gouttelettes minuscules sont éparpillées dans un énorme volume d'air.",
+    "source": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+    "theme": "Nature"
+  },
+  {
+    "id": "E026",
+    "question": "De combien de centimètres certains bambous peuvent-ils pousser en une seule journée ?",
+    "reponse": 91,
+    "unite": "cm",
+    "explication": "Jusqu'à 91 cm par jour, près de 4 cm par heure. On pourrait presque le voir grandir.",
+    "source": "https://fr.wikipedia.org/wiki/Bambou",
+    "theme": "Nature"
+  },
+  {
+    "id": "E027",
+    "question": "Quel âge avait la graine de palmier dattier qu'on a réussi à faire germer en Israël en 2005 ?",
+    "reponse": 2000,
+    "unite": "ans",
+    "explication": "Environ 2 000 ans ! Retrouvée dans la forteresse de Massada, elle a donné un palmier bien vivant.",
+    "source": "https://en.wikipedia.org/wiki/Judean_date_palm",
+    "theme": "Nature"
+  },
+  {
+    "id": "E028",
+    "question": "Quelle est la profondeur maximale du lac Baïkal, en Sibérie ?",
+    "reponse": 1642,
+    "unite": "mètres",
+    "explication": "1 642 m, le lac le plus profond du monde. Il contient environ 20 % de l'eau douce liquide en surface de la planète.",
+    "source": "https://fr.wikipedia.org/wiki/Lac_Baïkal",
+    "theme": "Nature"
+  },
+  {
+    "id": "E029",
+    "question": "Combien de jours terrestres dure UNE journée sur Vénus (un tour sur elle-même) ?",
+    "reponse": 243,
+    "unite": "jours",
+    "explication": "243 jours, plus long que son année (225 jours) ! Et en plus, elle tourne à l'envers.",
+    "source": "https://fr.wikipedia.org/wiki/Vénus_(planète)",
+    "theme": "Espace"
+  },
+  {
+    "id": "E030",
+    "question": "Combien de planètes Terre pourrait-on faire entrer dans le Soleil ?",
+    "reponse": 1300000,
+    "unite": "Terres",
+    "explication": "Environ 1,3 million ! Et pourtant, le Soleil n'est qu'une étoile de taille moyenne.",
+    "source": "https://fr.wikipedia.org/wiki/Soleil",
+    "theme": "Espace"
+  },
+  {
+    "id": "E031",
+    "question": "Entre 1969 et 1972, combien de personnes ont marché sur la Lune ?",
+    "reponse": 12,
+    "unite": "personnes",
+    "explication": "12 astronautes, tous américains, en 6 missions Apollo. Le dernier, Gene Cernan, a quitté la Lune le 14 décembre 1972.",
+    "source": "https://fr.wikipedia.org/wiki/Liste_des_astronautes_ayant_marché_sur_la_Lune",
+    "theme": "Espace"
+  },
+  {
+    "id": "E032",
+    "question": "Combien de levers de soleil voient les astronautes de l'ISS en 24 heures ?",
+    "reponse": 16,
+    "unite": "levers de soleil",
+    "explication": "16 ! La station fait le tour de la Terre en 90 minutes environ, à 28 000 km/h.",
+    "source": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
+    "theme": "Espace"
+  },
+  {
+    "id": "E033",
+    "question": "Quelle est la hauteur d'Olympus Mons, le plus grand volcan de Mars (environ) ?",
+    "reponse": 22,
+    "unite": "km",
+    "explication": "Environ 22 km, près de 2 fois et demie l'Everest ! Sa base est presque aussi grande que l'Italie.",
+    "source": "https://fr.wikipedia.org/wiki/Olympus_Mons",
+    "theme": "Espace"
+  },
+  {
+    "id": "E034",
+    "question": "Combien de secondes met la lumière du Soleil pour arriver jusqu'à nous ?",
+    "reponse": 499,
+    "unite": "secondes",
+    "explication": "Environ 499 s (8 min 19 s). Quand tu regardes le Soleil, tu le vois tel qu'il était il y a 8 minutes.",
+    "source": "https://fr.wikipedia.org/wiki/Unité_astronomique",
+    "theme": "Espace"
+  },
+  {
+    "id": "E035",
+    "question": "À 130 km/h sans jamais s'arrêter, combien de jours faudrait-il pour aller en voiture jusqu'à la Lune ?",
+    "reponse": 123,
+    "unite": "jours",
+    "explication": "384 400 km ÷ 130 km/h ≈ 2 957 h ≈ 123 jours. Prévoir beaucoup de pauses pipi.",
+    "source": "https://fr.wikipedia.org/wiki/Distance_de_la_Terre_à_la_Lune",
+    "theme": "Espace"
+  },
+  {
+    "id": "E036",
+    "question": "Combien d'années terrestres dure une année sur Neptune ?",
+    "reponse": 165,
+    "unite": "ans",
+    "explication": "Environ 165 ans ! Découverte en 1846, Neptune n'a bouclé son premier tour complet depuis sa découverte qu'en 2011.",
+    "source": "https://fr.wikipedia.org/wiki/Neptune_(planète)",
+    "theme": "Espace"
+  },
+  {
+    "id": "E037",
+    "question": "Une personne de 100 kg sur Terre : combien de kilos afficherait sa balance sur Mars ?",
+    "reponse": 38,
+    "unite": "kg",
+    "explication": "Environ 38 kg : la gravité sur Mars n'est que 38 % de celle de la Terre.",
+    "source": "https://fr.wikipedia.org/wiki/Mars_(planète)",
+    "theme": "Espace"
+  },
+  {
+    "id": "E038",
+    "question": "Combien de fois la lumière peut-elle faire le tour de la Terre en une seule seconde ?",
+    "reponse": 7.5,
+    "unite": "fois",
+    "explication": "Environ 7,5 fois : 300 000 km/s divisés par les 40 000 km du tour de la Terre.",
+    "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumière",
+    "theme": "Espace"
+  },
+  {
+    "id": "E039",
+    "question": "Combien de fuseaux horaires différents utilise la France, outre-mer compris (hors Antarctique) ?",
+    "reponse": 12,
+    "unite": "fuseaux",
+    "explication": "12, record mondial ! Grâce aux territoires d'outre-mer, de la Polynésie aux Antilles en passant par La Réunion.",
+    "source": "https://fr.wikipedia.org/wiki/Heure_en_France",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E040",
+    "question": "Combien de pays le Danube traverse-t-il ou longe-t-il ?",
+    "reponse": 10,
+    "unite": "pays",
+    "explication": "10 pays, record mondial pour un fleuve, de l'Allemagne à l'Ukraine. Il passe par 4 capitales.",
+    "source": "https://fr.wikipedia.org/wiki/Danube",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E041",
+    "question": "Combien d'îles compte la Suède ?",
+    "reponse": 267570,
+    "unite": "îles",
+    "explication": "Environ 267 570, record du monde ! Moins de 1 000 sont habitées.",
+    "source": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E042",
+    "question": "À quelle altitude se trouve La Paz, siège du gouvernement bolivien ?",
+    "reponse": 3640,
+    "unite": "mètres",
+    "explication": "Environ 3 640 m, la plus haute capitale (de fait) du monde. L'eau y bout vers 88 °C.",
+    "source": "https://fr.wikipedia.org/wiki/La_Paz",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E043",
+    "question": "Combien de kilomètres parcourt le Transsibérien, de Moscou à Vladivostok ?",
+    "reponse": 9289,
+    "unite": "km",
+    "explication": "9 289 km, environ 7 jours de train et 7 heures de décalage horaire entre le départ et l'arrivée.",
+    "source": "https://fr.wikipedia.org/wiki/Transsibérien",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E044",
+    "question": "Combien de kilomètres de côtes possède le Canada, îles comprises (environ) ?",
+    "reponse": 243000,
+    "unite": "km",
+    "explication": "Environ 243 000 km, le plus long littoral du monde : de quoi faire 6 fois le tour de la Terre.",
+    "source": "https://www150.statcan.gc.ca/n1/pub/11-402-x/2012000/chap/geo/geo01-eng.htm",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E045",
+    "question": "Combien de lacs (de plus de 5 ares) compte la Finlande ?",
+    "reponse": 187888,
+    "unite": "lacs",
+    "explication": "187 888 ! On la surnomme « le pays des mille lacs »… c'est très modeste.",
+    "source": "https://fr.wikipedia.org/wiki/Liste_des_lacs_de_Finlande",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E046",
+    "question": "Quelle distance sépare la Russie des États-Unis à l'endroit le plus proche ?",
+    "reponse": 3.8,
+    "unite": "km",
+    "explication": "Seulement 3,8 km, entre les deux îles Diomède. Mais 21 heures de décalage horaire (20 en été) : la ligne de changement de date passe entre elles !",
+    "source": "https://fr.wikipedia.org/wiki/Îles_Diomède",
+    "theme": "Géographie"
+  },
+  {
+    "id": "E047",
+    "question": "Combien d'années a duré la guerre de Cent Ans ?",
+    "reponse": 116,
+    "unite": "ans",
+    "explication": "116 ans (1337-1453), avec de longues trêves. Le nom « guerre de Cent Ans » n'est apparu qu'au XIXe siècle.",
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E048",
+    "question": "Combien de minutes a duré la guerre la plus courte de l'histoire (Royaume-Uni contre Zanzibar, 1896), environ ?",
+    "reponse": 38,
+    "unite": "minutes",
+    "explication": "Environ 38 minutes (45 selon certains récits) ! Zanzibar a capitulé juste après le bombardement du palais du sultan.",
+    "source": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarienne",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E049",
+    "question": "Vers quelle année après J.-C. a été décrit le premier distributeur automatique (d'eau bénite, contre une pièce) ?",
+    "reponse": 50,
+    "unite": "année",
+    "explication": "Vers l'an 50 ! Héron d'Alexandrie l'a décrit : la pièce tombait sur un plateau qui ouvrait une valve.",
+    "source": "https://fr.wikipedia.org/wiki/Distributeur_automatique",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E050",
+    "question": "Combien d'années séparent la construction de la Grande Pyramide de Gizeh et la naissance de Cléopâtre ?",
+    "reponse": 2490,
+    "unite": "ans",
+    "explication": "Environ 2 490 ans ! Cléopâtre vivait plus près de notre époque que de la construction des pyramides.",
+    "source": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E051",
+    "question": "Depuis quelle année enseigne-t-on à Oxford ?",
+    "reponse": 1096,
+    "unite": "année",
+    "explication": "Dès 1096 ! Elle est plus vieille que l'Empire aztèque (Tenochtitlan a été fondée vers 1325).",
+    "source": "https://www.ox.ac.uk/about/the-university/history",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E052",
+    "question": "En quelle année la guillotine a-t-elle été utilisée pour la dernière fois en France ?",
+    "reponse": 1977,
+    "unite": "année",
+    "explication": "En 1977, l'année de sortie du premier Star Wars ! La peine de mort a été abolie en 1981.",
+    "source": "https://fr.wikipedia.org/wiki/Hamida_Djandoubi",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E053",
+    "question": "Il y a combien d'années les derniers mammouths ont-ils disparu ?",
+    "reponse": 4000,
+    "unite": "ans",
+    "explication": "Environ 4 000 ans, sur l'île Wrangel en Sibérie : l'Égypte des pharaons existait déjà depuis plus de mille ans !",
+    "source": "https://www.eurekalert.org/news-releases/1048810",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E054",
+    "question": "Combien de jours ont été « sautés » en France en 1582, lors du passage au calendrier grégorien ?",
+    "reponse": 10,
+    "unite": "jours",
+    "explication": "10 jours : on est passé directement du 9 au 20 décembre 1582 !",
+    "source": "https://fr.wikipedia.org/wiki/Calendrier_grégorien",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E055",
+    "question": "Combien de minutes a mis le Titanic à couler après avoir heurté l'iceberg ?",
+    "reponse": 160,
+    "unite": "minutes",
+    "explication": "Environ 2 h 40 (160 min), entre 23 h 40 et 2 h 20 du matin.",
+    "source": "https://fr.wikipedia.org/wiki/Naufrage_du_Titanic",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E056",
+    "question": "Quelle est la longueur totale de la Grande Muraille de Chine, toutes sections comprises ?",
+    "reponse": 21196,
+    "unite": "km",
+    "explication": "21 196 km selon un relevé chinois de 2012, plus de la moitié du tour de la Terre. Et non, on ne la voit pas de l'espace à l'œil nu.",
+    "source": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E057",
+    "question": "Combien d'années a duré la construction de Notre-Dame de Paris ?",
+    "reponse": 182,
+    "unite": "ans",
+    "explication": "Environ 182 ans (1163-1345) : 6 ou 7 générations de bâtisseurs se sont succédé.",
+    "source": "https://fr.wikipedia.org/wiki/Cathédrale_Notre-Dame_de_Paris",
+    "theme": "Histoire"
+  },
+  {
+    "id": "E058",
+    "question": "En quelle année a été breveté le premier fax ?",
+    "reponse": 1843,
+    "unite": "année",
+    "explication": "En 1843, par l'Écossais Alexander Bain : plus de 30 ans AVANT le téléphone (1876) !",
+    "source": "https://fr.wikipedia.org/wiki/Télécopie",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E059",
+    "question": "En quelle année a été créé Tennis for Two, l'un des tout premiers jeux vidéo ?",
+    "reponse": 1958,
+    "unite": "année",
+    "explication": "En 1958, sur un oscilloscope, par un physicien américain qui voulait distraire les visiteurs de son labo.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis_for_Two",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E060",
+    "question": "En quelle année a-t-on scanné le tout premier code-barres en caisse ?",
+    "reponse": 1974,
+    "unite": "année",
+    "explication": "En 1974, dans l'Ohio : un paquet de chewing-gums, aujourd'hui exposé dans un musée.",
+    "source": "https://fr.wikipedia.org/wiki/Code-barres",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E061",
+    "question": "En quelle année a été breveté le premier lave-vaisselle à jets d'eau, ancêtre des nôtres ?",
+    "reponse": 1886,
+    "unite": "année",
+    "explication": "En 1886, par l'Américaine Josephine Cochrane, lassée que ses domestiques ébrèchent sa porcelaine.",
+    "source": "https://fr.wikipedia.org/wiki/Josephine_Cochrane",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E062",
+    "question": "En quelle année a été enregistrée la plus ancienne voix humaine qu'on peut encore écouter ?",
+    "reponse": 1860,
+    "unite": "année",
+    "explication": "En 1860, par le Français Scott de Martinville : on y entend « Au clair de la lune ». Lui-même ne pouvait pas la réécouter !",
+    "source": "https://fr.wikipedia.org/wiki/Phonautographe",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E063",
+    "question": "Le premier disque dur (IBM, 1956) pesait près d'une tonne. Combien de mégaoctets pouvait-il stocker ?",
+    "reponse": 3.75,
+    "unite": "Mo",
+    "explication": "3,75 Mo, à peine une photo de smartphone ! Ses 50 disques de 61 cm tournaient à 1 200 tours par minute.",
+    "source": "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E064",
+    "question": "Combien d'années séparent l'invention de la boîte de conserve (1810) et celle de l'ouvre-boîte ?",
+    "reponse": 45,
+    "unite": "ans",
+    "explication": "Environ 45 ans (premier ouvre-boîte en 1855) ! En attendant, on ouvrait les conserves au marteau et au burin.",
+    "source": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E065",
+    "question": "Combien de grammes pesait le premier téléphone portable du commerce, le Motorola DynaTAC 8000X ?",
+    "reponse": 790,
+    "unite": "grammes",
+    "explication": "Environ 790 g, la fameuse « brique » : 10 heures de charge pour 30 minutes d'appel.",
+    "source": "https://www.techradar.com/pro/looking-back-at-the-motorola-dynatac-8000x-the-first-mobile-phone-that-was-ever-sold-40-years-ago-today",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E066",
+    "question": "Combien de litres de lait faut-il pour une meule de parmesan (Parmigiano Reggiano) ?",
+    "reponse": 550,
+    "unite": "litres",
+    "explication": "Environ 550 litres : une cuve de 1 100 litres donne 2 meules d'environ 40 kg, affinées au moins 12 mois.",
+    "source": "https://parmigianoreggiano.com/product-guide-glossary",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E067",
+    "question": "Environ combien de fleurs de crocus faut-il pour obtenir 1 kg de safran ?",
+    "reponse": 150000,
+    "unite": "fleurs",
+    "explication": "Environ 150 000 fleurs, cueillies et épluchées à la main. D'où son surnom d'« or rouge ».",
+    "source": "https://fr.wikipedia.org/wiki/Safran_(épice)",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E068",
+    "question": "Des restes de pain carbonisé ont été retrouvés en Jordanie. Quel âge ont-ils ?",
+    "reponse": 14400,
+    "unite": "ans",
+    "explication": "Environ 14 400 ans ! Des chasseurs-cueilleurs faisaient déjà du pain plat avec des céréales sauvages, 4 000 ans avant l'invention de l'agriculture.",
+    "source": "https://www.ucl.ac.uk/news/2018/jul/bread-predates-agriculture-4000-years",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E069",
+    "question": "Combien de litres de sève d'érable faut-il pour faire 1 litre de sirop d'érable ?",
+    "reponse": 40,
+    "unite": "litres",
+    "explication": "Environ 40 litres : on fait bouillir la sève pendant des heures pour évaporer l'eau.",
+    "source": "https://fr.wikipedia.org/wiki/Sirop_d'érable",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E070",
+    "question": "En 1841, à La Réunion, un enfant esclave a découvert comment polliniser la vanille à la main. Quel âge avait-il ?",
+    "reponse": 12,
+    "unite": "ans",
+    "explication": "Edmond Albius avait 12 ans. Sa technique est encore utilisée dans le monde entier aujourd'hui.",
+    "source": "https://fr.wikipedia.org/wiki/Edmond_Albius",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E071",
+    "question": "En quelle année apparaît en Chine la brosse à dents à poils, ancêtre de la nôtre ?",
+    "reponse": 1498,
+    "unite": "année",
+    "explication": "En 1498 : des poils raides de nuque de cochon fixés sur un manche en os ou en bambou. Avant, on se frottait les dents avec des brindilles mâchées.",
+    "source": "https://www.loc.gov/everyday-mysteries/technology/item/who-invented-the-toothbrush-and-when-was-it-invented/",
+    "theme": "Inventions"
+  },
+  {
+    "id": "E072",
+    "question": "Combien de grains de café faut-il, environ, pour un seul expresso ?",
+    "reponse": 50,
+    "unite": "grains",
+    "explication": "Environ 50 grains : un expresso utilise 7 à 9 g de café moulu, et un grain torréfié pèse autour de 0,15 g.",
+    "source": "https://fr.wikipedia.org/wiki/Expresso",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E073",
+    "question": "De quelle année date la plus ancienne trace écrite du mot « pizza » ?",
+    "reponse": 997,
+    "unite": "année",
+    "explication": "De l'an 997, dans un texte en latin de Gaète, en Italie. Bien avant la tomate, arrivée d'Amérique au XVIe siècle !",
+    "source": "https://fr.wikipedia.org/wiki/Pizza",
+    "theme": "Bouffe"
+  },
+  {
+    "id": "E074",
+    "question": "Combien de lettres compte l'alphabet hawaïen ?",
+    "reponse": 13,
+    "unite": "lettres",
+    "explication": "13 : 5 voyelles, 7 consonnes et l'ʻokina (un coup de glotte). L'un des alphabets les plus courts du monde.",
+    "source": "https://fr.wikipedia.org/wiki/Hawaïen",
+    "theme": "Langues"
+  },
+  {
+    "id": "E075",
+    "question": "Combien de langues officielles la Bolivie reconnaît-elle dans sa Constitution ?",
+    "reponse": 37,
+    "unite": "langues",
+    "explication": "37 : l'espagnol et 36 langues indigènes, comme le quechua et l'aymara.",
+    "source": "https://fr.wikipedia.org/wiki/Langues_en_Bolivie",
+    "theme": "Langues"
+  },
+  {
+    "id": "E076",
+    "question": "Combien de lettres compte le nom complet du village gallois « Llanfair PG », réputé le plus long d'Europe ?",
+    "reponse": 58,
+    "unite": "lettres",
+    "explication": "58 lettres : Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch. Le nom a été inventé vers 1869 pour attirer les touristes à la gare !",
+    "source": "https://fr.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+    "theme": "Langues"
+  },
+  {
+    "id": "E077",
+    "question": "Combien de minutes a duré le plus long match de tennis de l'histoire (Wimbledon 2010) ?",
+    "reponse": 665,
+    "unite": "minutes",
+    "explication": "665 minutes (11 h 05) sur 3 jours ! Isner a battu Mahut 70-68 au 5e set. Le règlement a changé depuis.",
+    "source": "https://fr.wikipedia.org/wiki/Match_Isner-Mahut_au_tournoi_de_Wimbledon_2010",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E078",
+    "question": "Combien de points de couture DOUBLES (en forme de V) compte une balle de baseball ?",
+    "reponse": 108,
+    "unite": "points",
+    "explication": "108 points doubles, soit 216 points en tout, cousus à la main.",
+    "source": "https://en.wikipedia.org/wiki/Baseball_(ball)",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E079",
+    "question": "Combien de plumes compte un volant de badminton ?",
+    "reponse": 16,
+    "unite": "plumes",
+    "explication": "16 plumes d'oie ou de canard. Au smash, le volant dépasse 400 km/h, record des sports de raquette.",
+    "source": "https://fr.wikipedia.org/wiki/Volant_(badminton)",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E080",
+    "question": "Combien de kilomètres faisait le tout premier Tour de France, en 1903 ?",
+    "reponse": 2428,
+    "unite": "km",
+    "explication": "2 428 km en seulement 6 étapes, certaines de plus de 400 km, roulées en partie de nuit !",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France_1903",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E081",
+    "question": "En 1993, le Cubain Javier Sotomayor a établi le record du monde de saut en hauteur. Quelle hauteur a-t-il franchie ?",
+    "reponse": 245,
+    "unite": "cm",
+    "explication": "2,45 m, environ 50 cm au-dessus de sa propre tête (il mesure 1,93 m) !",
+    "source": "https://fr.wikipedia.org/wiki/Javier_Sotomayor",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E082",
+    "question": "Quelle vitesse de pointe a atteint Usain Bolt lors de son record du 100 m (2009) ?",
+    "reponse": 44.72,
+    "unite": "km/h",
+    "explication": "Environ 44,7 km/h ! Sa vitesse moyenne sur toute la course : 37,6 km/h.",
+    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E083",
+    "question": "Combien de fois faudrait-il plier en deux une feuille de papier (0,1 mm) pour que son épaisseur atteigne la Lune ?",
+    "reponse": 42,
+    "unite": "pliages",
+    "explication": "Seulement 42 fois ! L'épaisseur double à chaque pli : 0,1 mm × 2⁴² ≈ 440 000 km. En vrai, impossible de dépasser une douzaine de plis.",
+    "source": "https://fr.wikipedia.org/wiki/Distance_de_la_Terre_à_la_Lune",
+    "theme": "Objets"
+  },
+  {
+    "id": "E084",
+    "question": "Jeanne Calment, doyenne de l'humanité, a joué son propre rôle dans un film. À quel âge ?",
+    "reponse": 114,
+    "unite": "ans",
+    "explication": "À 114 ans, dans « Vincent et moi » (1990) : la personne la plus âgée jamais apparue dans un film. Elle racontait avoir croisé Van Gogh à Arles. Elle est morte à 122 ans.",
+    "source": "https://en.wikipedia.org/wiki/Jeanne_Calment",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E085",
+    "question": "Combien mesurait Robert Wadlow, l'homme le plus grand de l'histoire ?",
+    "reponse": 272,
+    "unite": "cm",
+    "explication": "2,72 m ! Et il grandissait encore à sa mort, à 22 ans.",
+    "source": "https://fr.wikipedia.org/wiki/Robert_Wadlow",
+    "theme": "Sport & records"
+  },
+  {
+    "id": "E086",
+    "question": "Selon BIC, quelle longueur de trait peut tracer un seul stylo BIC Cristal ?",
+    "reponse": 3,
+    "unite": "km",
+    "explication": "Jusqu'à environ 3 km de trait, juste avec l'encre du petit tube transparent !",
+    "source": "https://corporate.bic.com/en-us/our-creations",
+    "theme": "Objets"
+  },
+  {
+    "id": "E087",
+    "question": "Environ combien de litres d'eau faut-il pour fabriquer un seul tee-shirt en coton ?",
+    "reponse": 2700,
+    "unite": "litres",
+    "explication": "Environ 2 700 litres, surtout pour cultiver le coton : de quoi boire pendant 2 ans et demi.",
+    "source": "https://www.worldwildlife.org/stories/the-impact-of-a-cotton-t-shirt",
+    "theme": "Objets"
+  },
+  {
+    "id": "E088",
+    "question": "Combien de feuilles A4 peut-on découper dans une feuille A0 ?",
+    "reponse": 16,
+    "unite": "feuilles",
+    "explication": "16 ! Chaque format est la moitié du précédent : A0 → A1 → A2 → A3 → A4. Et une A0 fait exactement 1 m².",
+    "source": "https://fr.wikipedia.org/wiki/Format_de_papier",
+    "theme": "Objets"
+  },
+  {
+    "id": "E089",
+    "question": "Par forte chaleur, de combien de centimètres au maximum le sommet de la tour Eiffel peut-il pencher ?",
+    "reponse": 18,
+    "unite": "cm",
+    "explication": "Jusqu'à 18 cm ! Le soleil chauffe et dilate une seule face, alors la tour s'incline du côté opposé, puis se redresse en refroidissant.",
+    "source": "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/pourquoi-la-tour-eiffel-change-de-taille",
+    "theme": "Objets"
+  },
+  {
+    "id": "E090",
+    "question": "Combien de centimètres de haut mesure La Joconde ?",
+    "reponse": 77,
+    "unite": "cm",
+    "explication": "Seulement 77 cm sur 53. Beaucoup de visiteurs du Louvre sont surpris de la voir si petite.",
+    "source": "https://fr.wikipedia.org/wiki/La_Joconde",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E091",
+    "question": "Combien d'années doit durer le morceau d'orgue de John Cage joué dans une église allemande depuis 2001 ?",
+    "reponse": 639,
+    "unite": "ans",
+    "explication": "639 ans ! Le concert d'Halberstadt doit finir en 2640. Un seul accord peut durer plusieurs années.",
+    "source": "https://fr.wikipedia.org/wiki/Organ²/ASLSP",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E092",
+    "question": "Combien de cordes possède une harpe de concert ?",
+    "reponse": 47,
+    "unite": "cordes",
+    "explication": "47 cordes, et 7 pédales pour changer de tonalité. Elle pèse environ 40 kg.",
+    "source": "https://fr.wikipedia.org/wiki/Harpe",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E093",
+    "question": "Combien d'années Michel-Ange a-t-il mis pour peindre le plafond de la chapelle Sixtine ?",
+    "reponse": 4,
+    "unite": "ans",
+    "explication": "4 ans (1508-1512), debout sur des échafaudages, la tête en arrière. Et il se considérait sculpteur, pas peintre !",
+    "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E094",
+    "question": "Combien mesure l'index de la statue de la Liberté ?",
+    "reponse": 2.44,
+    "unite": "mètres",
+    "explication": "2,44 m, plus grand qu'un humain ! Son nez mesure 1,37 m.",
+    "source": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E095",
+    "question": "Quelle est la largeur des Noces de Cana, le plus grand tableau du Louvre ?",
+    "reponse": 9.94,
+    "unite": "mètres",
+    "explication": "Presque 10 m de large (et 6,77 m de haut), avec plus de 100 personnages peints !",
+    "source": "https://fr.wikipedia.org/wiki/Les_Noces_de_Cana_(Véronèse)",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E096",
+    "question": "Dans le Boléro de Ravel, combien de fois la caisse claire répète-t-elle le même rythme ?",
+    "reponse": 169,
+    "unite": "fois",
+    "explication": "169 fois, sans jamais changer, pendant environ 15 minutes ! Ravel parlait lui-même d'une « expérience ».",
+    "source": "https://fr.wikipedia.org/wiki/Boléro_(Ravel)",
+    "theme": "Art & musique"
+  },
+  {
+    "id": "E097",
+    "question": "Combien de secondes dure le plus ancien film encore conservé (Roundhay Garden Scene, 1888) ?",
+    "reponse": 2,
+    "unite": "secondes",
+    "explication": "Environ 2 secondes ! Louis Le Prince y filme sa famille dans un jardin anglais.",
+    "source": "https://fr.wikipedia.org/wiki/Roundhay_Garden_Scene",
+    "theme": "Cinéma"
+  },
+  {
+    "id": "E098",
+    "question": "Combien d'années a duré le tournage du film Boyhood, avec les mêmes acteurs ?",
+    "reponse": 12,
+    "unite": "ans",
+    "explication": "12 ans ! Le réalisateur filmait quelques jours par an pour voir son acteur principal grandir pour de vrai.",
+    "source": "https://fr.wikipedia.org/wiki/Boyhood_(film,_2014)",
+    "theme": "Cinéma"
+  },
+  {
+    "id": "E099",
+    "question": "Combien de figurants ont joué dans la scène des funérailles du film Gandhi (1982) ?",
+    "reponse": 300000,
+    "unite": "figurants",
+    "explication": "Environ 300 000, dont 200 000 bénévoles : record du monde selon le Guinness ! Tournée le 31 janvier 1981, 33 ans jour pour jour après les vraies funérailles.",
+    "source": "https://www.guinnessworldrecords.com/world-records/69811-most-film-extras",
+    "theme": "Cinéma"
+  },
+  {
+    "id": "E100",
+    "question": "Combien de positions de caméra compte la scène de la douche de Psychose, qui dure environ 3 minutes ?",
+    "reponse": 78,
+    "unite": "positions",
+    "explication": "78 positions de caméra pour à peine 3 minutes, tournées en une semaine. Le « sang » ? Du sirop de chocolat !",
+    "source": "https://fr.wikipedia.org/wiki/Psychose_(film)",
+    "theme": "Cinéma"
+  }
+]

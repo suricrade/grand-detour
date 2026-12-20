@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Le Grand Détour</title>
+  <meta name="description" content="Jeu de plateau de culture générale pour 2 joueurs, sur un seul téléphone.">
+  <meta name="theme-color" content="#FFF3DC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Grand Détour">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icone-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icone-180.png">
+  <link rel="preload" href="assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="ecran-accueil" class="ecran actif" aria-label="Accueil">
+      <div class="chargement">Chargement…</div>
+    </section>
+
+    <section id="ecran-jeu" class="ecran" aria-label="Partie">
+      <header id="entete"></header>
+      <div id="zone-plateau">
+        <svg id="plateau" role="img" aria-label="Plateau de jeu" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <footer id="panneau"></footer>
+    </section>
+
+    <div id="overlay" class="overlay" aria-live="polite"></div>
+  </main>
+
+  <script src="js/verif.js"></script>
+  <script src="js/plateau.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
