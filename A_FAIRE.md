@@ -50,5 +50,6 @@
 ## 5. Livraison
 - [x] manifest + icônes + service worker (hors ligne)
 - [x] Test complet dans un navigateur iPhone simulé (Playwright)
-- [ ] Dépôt GitHub + GitHub Pages
+- [x] Dépôt GitHub (suricrade/grand-detour)
+- [ ] Activer GitHub Pages (réglage à faire par le propriétaire du dépôt)
 - [ ] Lien final + explication « Ajouter à l'écran d'accueil »
